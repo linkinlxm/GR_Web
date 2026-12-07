@@ -6,9 +6,9 @@ GR Link connects the iPhone directly to a supported Ricoh GR camera's local Wi-F
 
 1. Add or select the camera in GR Link.
 2. Let GR Link establish the connection required by that model. GR II uses direct Wi-Fi; later models can use Bluetooth pairing and Wi-Fi handoff.
-3. Open Gallery to browse the SD card with cursor-based pagination.
+3. Open Gallery to browse photos stored on the camera.
 4. Preview JPEG or DNG files and select the images to save.
-5. Start the download queue. Up to three transfers can run concurrently, and Live Activity can show progress from the Lock Screen.
+5. Start the download. Live Activity can show progress from the Lock Screen.
 
 Downloaded images are saved to the iOS Photo Library or the app container according to the action the user chooses. Photos are not uploaded to a GR Link-operated service.
 

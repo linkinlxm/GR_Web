@@ -16,7 +16,7 @@ GR Link supports GR II, GR III, GR III HDF, GR IIIx, GR IIIx HDF, GR IV, GR IV H
 
 ## Connection help
 
-Bluetooth-equipped cameras must be in pairing mode before pairing inside GR Link. Live view and gallery access use the camera's local Wi-Fi connection. Stay close to the camera and disconnect other devices from its Wi-Fi if live view becomes unstable.
+Bluetooth-equipped cameras must be in pairing mode before pairing inside GR Link. See the visual [GR Link User Guide](https://gr-link.liljackson.org/guide/) for exact GR III / IIIx (manual 6-digit code) and GR IV (skip GR WORLD QR code, confirm-only) menu paths and camera screens. Live view and gallery access use the camera's local Wi-Fi connection. Stay close to the camera and disconnect other devices from its Wi-Fi if live view becomes unstable.
 
 GR II connects directly by Wi-Fi rather than using the Bluetooth handoff flow of later models.
 

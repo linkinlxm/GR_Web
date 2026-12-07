@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>GR Link 사용 가이드 — Ricoh GR 페어링 방법, 라이브 뷰 및 사진 전송</title>
+  <meta name="description" content="iOS 및 HarmonyOS 공통 GR Link 사용 가이드. Ricoh GR IV, GR III / IIIx, GR II 첫 페어링 카메라 화면 안내, 메뉴 경로, 사진 전송, 라이브 뷰, 사진 정리 및 문제 해결.">
+  <link rel="alternate" hreflang="en" href="https://gr-link.liljackson.org/guide/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://gr-link.liljackson.org/zh/guide/">
+  <link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/guide/">
+  <link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/guide/">
+  <link rel="canonical" href="https://gr-link.liljackson.org/ko/guide/">
+  <link rel="alternate" type="text/markdown" href="https://gr-link.liljackson.org/ko/guide/index.md">
+
+  <meta property="og:title" content="GR Link 사용 가이드 — Ricoh GR 페어링 및 핵심 워크플로우">
+  <meta property="og:description" content="Ricoh GR IV, GR III / IIIx, GR II 페어링 화면 안내와 사진 전송·라이브 뷰·정리·레시피 사용법.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://gr-link.liljackson.org/ko/guide/">
+  <meta property="og:image" content="https://gr-link.liljackson.org/assets/images/app-icon.png">
+
+  <link rel="icon" type="image/png" href="/assets/images/app-icon.png">
+  <link rel="stylesheet" href="/assets/fonts/plus-jakarta.css">
+  <link rel="stylesheet" href="/assets/css/tailwind.css">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="font-body antialiased bg-neu-bg text-neu-fg">
+  <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#E0E5EC]/80">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+      <a href="/ko/" class="flex items-center gap-3">
+        <img src="/assets/images/app-icon.png" alt="GR Link 앱 아이콘" class="w-10 h-10 rounded-xl neu-extruded-sm">
+        <span class="font-display font-bold text-xl">GR Link</span>
+      </a>
+      <div class="flex items-center gap-5 text-sm font-medium">
+        <a href="/ko/compatible-cameras/" class="text-neu-muted hover:text-neu-accent-dark hidden sm:inline">호환성</a>
+        <a href="/support.html" class="text-neu-muted hover:text-neu-accent-dark">지원</a>
+        <details class="language-menu"><summary aria-label="언어 선택">한국어</summary><div class="language-options"><a href="/guide/" lang="en" hreflang="en">English</a><a href="/zh/guide/" lang="zh-Hans" hreflang="zh-Hans">中文</a><a href="/ja/guide/" lang="ja" hreflang="ja">日本語</a><a href="/ko/guide/" lang="ko" hreflang="ko" aria-current="page">한국어</a></div></details>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-6xl mx-auto px-6 py-14 md:py-20">
+    <header class="max-w-4xl">
+      <p class="font-display font-bold text-neu-accent-dark mb-4">사용 가이드 · iOS &amp; HarmonyOS · GR II / III / IIIx / IV</p>
+      <h1 class="font-display font-extrabold text-4xl md:text-6xl tracking-tight leading-tight">GR Link 시작 가이드</h1>
+      <p class="mt-6 text-lg md:text-xl text-neu-muted leading-relaxed">Ricoh GR 카메라의 첫 페어링부터 일상 촬영·사진 전송·정리까지 한눈에 볼 수 있는 공통 가이드입니다. GR III / IIIx와 GR IV의 페어링 방식 차이를 실제 카메라 화면과 함께 안내합니다.</p>
+
+      <div class="mt-8 flex flex-wrap gap-3 text-sm font-semibold">
+        <a href="#pairing" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-fg">1. 카메라 페어링</a>
+        <a href="#gr4" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-muted hover:text-neu-accent-dark">GR IV</a>
+        <a href="#gr3" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-muted hover:text-neu-accent-dark">GR III / IIIx</a>
+        <a href="#gr2" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-muted hover:text-neu-accent-dark">GR II</a>
+        <a href="#workflow" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-fg">2. 핵심 워크플로우</a>
+        <a href="#tips" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-fg">3. 권한 및 문제 해결</a>
+      </div>
+    </header>
+
+    <section id="pairing" class="mt-16" aria-labelledby="pairing-title">
+      <div class="max-w-3xl">
+        <p class="font-display font-bold text-neu-accent-dark text-sm uppercase tracking-wider mb-2">1단계 · 가장 중요</p>
+        <h2 id="pairing-title" class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">한 번 페어링하면 다음부터 자동 연결</h2>
+        <p class="mt-4 text-neu-muted leading-relaxed">GR III / IIIx와 GR IV는 Bluetooth 인증 방식이 다르며, GR II는 Wi-Fi 직접 연결을 사용합니다. 사용 중인 모델의 안내에 따라 한 번만 페어링하면 이후 앱을 열 때마다 자동으로 연결됩니다.</p>
+      </div>
+
+      <article id="gr4" class="mt-10 rounded-[32px] bg-neu-bg p-6 md:p-10 neu-extruded">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-display font-bold text-2xl md:text-3xl">GR IV / GR IV HDF / GR IV Monochrome</h3>
+          <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-neu-accent/20 text-neu-accent-dark">확인만 하면 완료 · 코드 입력 불필요</span>
+        </div>
+
+        <div class="mt-5 rounded-2xl bg-neu-bg p-4 md:p-5 neu-inset-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-neu-muted">카메라 메뉴 경로</p>
+          <p class="mt-1 font-semibold text-neu-fg leading-relaxed">MENU &rarr; 설정 메뉴(6페이지) &rarr; 무선 통신 설정 &rarr; 동작 모드(켜짐) &rarr; 페어링 &rarr; 페어링 실행 &rarr; QR 화면을 OK로 넘겨 <code class="font-bold">GR_xxxxxx</code> 표시까지 이동</p>
+        </div>
+
+        <div class="mt-5 rounded-2xl bg-neu-accent/15 p-4 md:p-5 border border-neu-accent-dark/20">
+          <p class="font-semibold text-neu-fg">GR IV 핵심 주의사항: GR WORLD QR 코드 화면에 머무르지 마세요.</p>
+          <p class="mt-1 text-sm text-neu-muted leading-relaxed">카메라에서 <strong>OK</strong>를 눌러 기기 이름 <strong>GR_xxxxxx</strong>가 표시될 때까지 이동한 뒤 앱에서 검색하세요. 암호를 직접 입력할 필요 없이 6자리 코드가 일치하면 휴대폰에서 허용을 누르고 카메라 <strong>OK</strong>를 누르면 완료됩니다.</p>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr4-menu-en.jpg" alt="GR IV 기기 이름 GR_7114FB 대기 화면(영문)" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">1. QR 화면을 OK로 넘기고 GR_xxx 대기 화면으로 이동</figcaption>
+          </figure>
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr4-confirm-en.jpg" alt="GR IV 6자리 인증 코드 확인 화면(영문)" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">2. 6자리 코드 확인 후 휴대폰 승인 및 카메라 OK</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article id="gr3" class="mt-10 rounded-[32px] bg-neu-bg p-6 md:p-10 neu-extruded">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-display font-bold text-2xl md:text-3xl">GR III / GR III HDF / GR IIIx / GR IIIx HDF</h3>
+          <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-neu-accent/20 text-neu-accent-dark">6자리 인증 코드 직접 입력</span>
+        </div>
+
+        <div class="mt-5 rounded-2xl bg-neu-bg p-4 md:p-5 neu-inset-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-neu-muted">카메라 메뉴 경로</p>
+          <p class="mt-1 font-semibold text-neu-fg leading-relaxed">MENU &rarr; 설정 메뉴(6페이지) &rarr; Bluetooth 설정 &rarr; 동작 모드(전원 꺼짐 시에도 연결) &rarr; 페어링 &rarr; 페어링 실행</p>
+        </div>
+
+        <p class="mt-4 text-sm text-neu-muted leading-relaxed">동작 모드를 <strong>전원 꺼짐 시에도 연결</strong>로 설정하면 카메라 전원이 꺼진 상태에서도 Bluetooth로 깨워 사진을 전송할 수 있습니다. 페어링 실행 후 앱에서 카메라를 선택하고, 카메라 화면의 6자리 인증 코드를 휴대폰 팝업에 직접 입력하세요.</p>
+
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr3-menu-en.jpg" alt="GR III 동작 모드 화면(영문)" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">1. 동작 모드: 전원 꺼짐 시에도 연결</figcaption>
+          </figure>
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr3-code-en.jpg" alt="GR III 페어링 실행 6자리 인증 코드 화면(영문)" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">2. 페어링 실행에서 6자리 코드 확인 후 휴대폰 입력</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article id="gr2" class="mt-10 rounded-[32px] bg-neu-bg p-6 md:p-10 neu-extruded">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-display font-bold text-2xl md:text-3xl">GR II</h3>
+          <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-neu-bg neu-inset-sm text-neu-muted">Wi-Fi 직접 연결 · Bluetooth 미지원</span>
+        </div>
+        <ol class="mt-5 space-y-3 text-neu-muted list-decimal list-inside leading-relaxed">
+          <li>GR II 본체에서 Wi-Fi를 켭니다.</li>
+          <li>휴대폰 Wi-Fi 설정에서 카메라 네트워크(<code class="text-neu-fg font-semibold">RICOH_…</code>)에 연결합니다(인터넷 없음 알림 시 연결 유지 선택).</li>
+          <li>GR Link로 돌아오면 자동으로 인식되어 JPEG/RAW 전송, 라이브 뷰, HTTP 원격 셔터 및 전원 끄기를 사용할 수 있습니다.</li>
+        </ol>
+      </article>
+    </section>
+
+    <section id="workflow" class="mt-20" aria-labelledby="workflow-title">
+      <div class="max-w-3xl">
+        <p class="font-display font-bold text-neu-accent-dark text-sm uppercase tracking-wider mb-2">2단계 · 핵심 워크플로우</p>
+        <h2 id="workflow-title" class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">촬영부터 공유까지 4가지 핵심 흐름</h2>
+        <p class="mt-4 text-neu-muted leading-relaxed">iOS와 HarmonyOS 모두 동일한 직관적 워크플로우를 제공합니다.</p>
+      </div>
+      <p class="screenshot-language-note">화면 예시는 영문 UI 기준이며 앱은 한국어 인터페이스를 지원합니다.</p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <h3 class="font-display font-bold text-xl">1. 자동 재연결 및 필요 시 Wi-Fi 전환</h3>
+          <p class="text-neu-muted leading-relaxed text-sm">앱을 열면 Bluetooth로 자동 연결되고, 갤러리나 라이브 뷰를 열 때만 카메라 Wi-Fi로 전환되어 배터리를 아낍니다.</p>
+          <div class="mt-auto rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore/01_hero.webp" alt="GR Link 연결된 카메라 홈 화면" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <h3 class="font-display font-bold text-xl">2. 빠른 선별 및 JPEG / RAW 일괄 전송</h3>
+          <p class="text-neu-muted leading-relaxed text-sm">미다운로드·RAW 필터와 핀치 그리드 밀도 조절, 선택 모드 중 전체 화면 미리보기를 지원하며 원본을 앨범에 바로 저장합니다.</p>
+          <div class="mt-auto rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore/02_transfer.webp" alt="GR Link 사진 전송 갤러리" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <h3 class="font-display font-bold text-xl">3. 휴대폰이 무선 뷰파인더로</h3>
+          <p class="text-neu-muted leading-relaxed text-sm">실시간 라이브 뷰에서 탭 초점, 다이얼로 셔터·조리개·ISO·노출 보정 조절, 셀프 타이머와 인터벌 촬영까지 제어할 수 있습니다.</p>
+          <div class="mt-auto rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore/03_viewfinder.webp" alt="GR Link 라이브 뷰와 노출 다이얼" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <h3 class="font-display font-bold text-xl">4. 스와이프 정리, 콜라주 및 레시피 관리</h3>
+          <p class="text-neu-muted leading-relaxed text-sm">위로 스와이프해 휴지통에 안전하게 임시 보관하고, 다양한 프레임으로 콜라주를 만들며, 사진 속 Ricoh 레시피를 불러오고 관리할 수 있습니다.</p>
+          <div class="mt-auto grid grid-cols-2 gap-3 rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore/04_sort.webp" alt="GR Link 스와이프 정리" class="w-full h-auto rounded-xl" loading="lazy">
+            <img src="/assets/images/appstore/05_collage.webp" alt="GR Link 콜라주 템플릿" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="tips" class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8" aria-labelledby="tips-title">
+      <article class="rounded-[32px] bg-neu-bg p-8 neu-extruded">
+        <h2 id="tips-title" class="font-display font-bold text-2xl mb-4">권한 및 개인정보 보호</h2>
+        <p class="text-sm text-neu-muted leading-relaxed mb-4">계정 로그인 없이 100% 기기 내에서만 동작하며, 분석 SDK나 광고 추적이 전혀 없습니다.</p>
+        <ul class="space-y-3 text-sm text-neu-muted leading-relaxed list-disc list-inside">
+          <li><strong class="text-neu-fg">Bluetooth 및 로컬 네트워크:</strong> 카메라 검색, 깨우기, 직접 통신에 사용됩니다.</li>
+          <li><strong class="text-neu-fg">사진 보관함:</strong> 다운로드한 JPEG / RAW / 동영상 저장 및 정리에 사용됩니다.</li>
+          <li><strong class="text-neu-fg">위치 정보(선택):</strong> 지오태깅 기능을 켠 경우에만 기기 내부에서 사용됩니다.</li>
+        </ul>
+      </article>
+
+      <article class="rounded-[32px] bg-neu-bg p-8 neu-extruded">
+        <h2 class="font-display font-bold text-2xl mb-4">빠른 문제 해결</h2>
+        <ul class="space-y-3 text-sm text-neu-muted leading-relaxed list-disc list-inside">
+          <li><strong class="text-neu-fg">GR IV가 검색되지 않을 때:</strong> GR WORLD QR 코드 화면을 OK로 넘겨 <code class="text-neu-fg">GR_xxxxxx</code> 화면이 표시되는지 확인하세요.</li>
+          <li><strong class="text-neu-fg">전원이 꺼진 상태에서 깨어나지 않을 때:</strong> 동작 모드가 켜져 있는지, USB 케이블이 분리되어 있는지 확인하세요.</li>
+          <li><strong class="text-neu-fg">Wi-Fi 연결 후 사진이 불러와지지 않을 때:</strong> 인터넷 없음 팝업에서 연결 유지를 선택하고 다른 기기가 카메라에 연결되어 있지 않은지 확인하세요.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="mt-16 text-center">
+      <h2 class="font-display font-bold text-3xl">GR Link 시작하기</h2>
+      <p class="mt-3 text-neu-muted">무료. iOS 17.2 이상 및 HarmonyOS 지원.</p>
+      <div class="mt-7 flex flex-wrap justify-center gap-4">
+        <a href="https://apps.apple.com/kr/app/gr-link/id6757835191" class="inline-flex px-8 py-4 rounded-2xl bg-neu-accent text-white font-bold neu-extruded neu-btn">App Store에서 다운로드</a>
+        <a href="/ko/compatible-cameras/" class="inline-flex px-7 py-4 rounded-2xl bg-neu-bg text-neu-fg font-semibold neu-extruded neu-btn">지원 카메라 보기</a>
+      </div>
+      <p class="mt-8 text-xs text-neu-muted">GR Link는 독립적으로 개발된 서드파티 앱이며 Ricoh Imaging Company, Ltd.와 제휴하거나 보증받지 않습니다.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -29,6 +29,7 @@ Feature availability varies because the camera generations do not expose identic
 GR II uses a direct Wi-Fi setup because it does not provide the Bluetooth handoff used by later models. GR III, GR IIIx, and GR IV families can use Bluetooth pairing and the camera's Wi-Fi network for operations that need image or live-view data.
 
 The maintained compatibility table is available as HTML at https://gr-link.liljackson.org/compatible-cameras/ and as Markdown at https://gr-link.liljackson.org/compatible-cameras/index.md.
+Step-by-step pairing and workflow guidance (including GR III / IIIx manual passcode vs GR IV QR-skip confirm-only instructions) is available at https://gr-link.liljackson.org/guide/ (Markdown: https://gr-link.liljackson.org/guide/index.md).
 
 ## Connection model
 
@@ -46,9 +47,9 @@ Feature documentation: https://gr-link.liljackson.org/features/remote-control.md
 
 ## Gallery and photo transfer
 
-GR Link can browse images stored on the camera's SD card. It supports JPEG and DNG preview and transfer. Cursor-based pagination allows the gallery to continue past large camera libraries rather than relying on a single fixed-size response.
+GR Link can browse images stored on the camera's SD card. It supports JPEG and DNG preview and transfer, including larger camera libraries.
 
-Users can select multiple images and place them in a download queue. Up to three photos can transfer concurrently. Live Activity can expose transfer progress on the iPhone Lock Screen. Destination and Photo Library behavior depend on the save action chosen by the user.
+Users can select multiple images and place them in a download queue. Live Activity can expose transfer progress on the iPhone Lock Screen. Destination and Photo Library behavior depend on the save action chosen by the user.
 
 Photo files move directly from camera to iPhone. GR Link does not proxy or upload them through a server operated by the developer.
 
@@ -60,7 +61,7 @@ GR Link includes an Image Control recipe library. Users can create and edit reci
 
 Recipe data and preferences can sync between the user's Apple devices through the user's private iCloud container. GR Link cannot access that private container. Recipes can appear in Spotlight and supported actions can be used through Siri and Shortcuts.
 
-On supported GR IV configurations, GR Link can push a recipe over Bluetooth to the camera's Custom 1, Custom 2, or Custom 3 slot. The app reads back the result to verify the write. The exact writable parameters depend on model and firmware, so a recipe that contains model-specific controls is not assumed to be portable to every camera.
+Supported camera configurations can receive compatible recipes from GR Link. Availability depends on the camera model, recipe parameters, and firmware.
 
 Feature documentation: https://gr-link.liljackson.org/features/recipes.md
 Community pack: https://gr-link.liljackson.org/assets/downloads/GR_Link_Recipes.grrecipe

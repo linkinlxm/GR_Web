@@ -11,7 +11,7 @@ GR Link supports the Ricoh GR II, GR III, GR III HDF, GR IIIx, GR IIIx HDF, GR I
 | GR II | Direct camera Wi-Fi | Supported | Camera/firmware-dependent controls | Library, import, export, and sharing |
 | GR III / GR III HDF | Bluetooth pairing plus camera Wi-Fi | Supported | Live view and remote controls | Library, import, export, tagging, and iCloud sync |
 | GR IIIx / GR IIIx HDF | Bluetooth pairing plus camera Wi-Fi | Supported | Live view and remote controls | Library, import, export, tagging, and iCloud sync |
-| GR IV / GR IV HDF | Bluetooth pairing plus camera Wi-Fi | Supported | Live view and remote controls | Library plus Bluetooth push to Custom 1/2/3 where supported |
+| GR IV / GR IV HDF | Bluetooth pairing plus camera Wi-Fi | Supported | Live view and remote controls | Library plus applying compatible recipes where supported |
 | GR IV Monochrome | Bluetooth pairing plus camera Wi-Fi | Supported | Model-adapted live view and remote controls | Monochrome-aware recipes; camera-write availability depends on parameters and firmware |
 
 ## Why features vary

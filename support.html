@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Support — GR Link</title>
   <meta name="description" content="Get help with GR Link — the Ricoh GR camera companion app.">
@@ -13,10 +13,7 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/images/app-icon.png">
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/fonts/plus-jakarta.css">
 
   <!-- Tailwind (locally built via `npm run build:css`; see tailwind.config.js) -->
   <link rel="stylesheet" href="assets/css/tailwind.css">
@@ -74,7 +71,7 @@
 
             <div class="mt-6">
               <h3 class="font-display font-semibold text-lg mb-2">The camera won't pair over Bluetooth.</h3>
-              <p>Make sure Bluetooth is enabled on your iPhone and the camera. Put the camera into pairing mode (see your camera's manual), then tap "Pair" inside GR Link. If the pairing fails, toggle Bluetooth off and on again and retry.</p>
+              <p>Make sure Bluetooth is enabled on your phone and the camera. Put the camera into pairing mode — note that GR III / IIIx requires manually entering a 6-digit code, while GR IV requires skipping the GR WORLD QR screen until <code>GR_xxxxxx</code> appears and confirming the matching code. Follow our step-by-step <a href="/guide/#pairing" class="text-neu-accent-dark hover:underline">camera pairing guide with LCD diagrams</a>. If pairing still fails, toggle Bluetooth off and on again and retry.</p>
             </div>
 
             <div class="mt-6">

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Privacy Policy — GR Link</title>
   <meta name="description" content="GR Link privacy policy. Your data stays on your device.">
@@ -11,9 +11,7 @@
 
   <link rel="icon" type="image/png" href="assets/images/app-icon.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/fonts/plus-jakarta.css">
 
   <link rel="stylesheet" href="assets/css/tailwind.css">
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -68,7 +66,7 @@
             <h2 class="font-display font-bold text-xl mb-3" data-i18n="privacy.s3.title">3. iOS permissions and why</h2>
             <div data-i18n="privacy.s3.body"><ul class="space-y-2 list-disc list-inside">
                 <li><strong>Bluetooth</strong> — Pair with your camera, send remote shutter, transition to Wi-Fi.</li>
-                <li><strong>Local Network</strong> — HTTP communication with your camera at 192.168.0.1 over Wi-Fi.</li>
+                <li><strong>Local Network</strong> — Direct communication with your camera over its local Wi-Fi network.</li>
                 <li><strong>Location (When In Use)</strong> — Required by iOS to read Wi-Fi network info and configure hotspot connections; also used for optional geotagging.</li>
                 <li><strong>Photo Library (Add)</strong> — Save downloaded photos.</li>
                 <li><strong>Photo Library (Read)</strong> — Browse and manage downloaded photos within the App.</li>

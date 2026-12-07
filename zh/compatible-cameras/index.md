@@ -9,7 +9,7 @@
 | GR II | 直接连接相机 Wi-Fi | JPEG/DNG | 控制能力取决于相机与固件 | 配方库、导入、导出与分享 |
 | GR III / HDF | 蓝牙配对 + 相机 Wi-Fi | JPEG/DNG | 实时取景与遥控 | 配方库、标签、导入导出、iCloud 同步 |
 | GR IIIx / HDF | 蓝牙配对 + 相机 Wi-Fi | JPEG/DNG | 实时取景与遥控 | 配方库、标签、导入导出、iCloud 同步 |
-| GR IV / HDF | 蓝牙配对 + 相机 Wi-Fi | JPEG/DNG | 实时取景与遥控 | 支持时可写入 Custom 1/2/3 |
+| GR IV / HDF | 蓝牙配对 + 相机 Wi-Fi | JPEG/DNG | 实时取景与遥控 | 支持时可应用兼容配方 |
 | GR IV Monochrome | 蓝牙配对 + 相机 Wi-Fi | JPEG/DNG | 针对机型适配 | 黑白配方；写入能力取决于参数和固件 |
 
 如果兼容性表现与说明不一致，请将相机型号、相机固件、iOS 版本、GR Link 版本和复现步骤发送至 [support@liljackson.org](mailto:support@liljackson.org?subject=GR%20Link%20Compatibility)。

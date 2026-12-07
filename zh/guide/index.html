@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>GR Link 使用指南 — 理光 GR 配对图解、实时取景与传图流程</title>
+  <meta name="description" content="GR Link 通用使用指南（覆盖 iOS 与鸿蒙端）：理光 GR IV、GR III / IIIx 与 GR II 首次配对相机屏幕图解、菜单路径、实时取景、选片传图、整理拼图与常见问题排查。">
+  <link rel="alternate" hreflang="en" href="https://gr-link.liljackson.org/guide/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://gr-link.liljackson.org/zh/guide/">
+  <link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/guide/">
+  <link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/guide/">
+  <link rel="canonical" href="https://gr-link.liljackson.org/zh/guide/">
+  <link rel="alternate" type="text/markdown" href="https://gr-link.liljackson.org/zh/guide/index.md">
+
+  <meta property="og:title" content="GR Link 使用指南 — 理光 GR 配对图解与日常流程">
+  <meta property="og:description" content="理光 GR IV、GR III / IIIx、GR II 首次配对实机屏幕图解、菜单路径，以及传图、实时取景、整理拼图与配方使用说明。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://gr-link.liljackson.org/zh/guide/">
+  <meta property="og:image" content="https://gr-link.liljackson.org/assets/images/app-icon.png">
+
+  <link rel="icon" type="image/png" href="/assets/images/app-icon.png">
+  <link rel="stylesheet" href="/assets/fonts/plus-jakarta.css">
+  <link rel="stylesheet" href="/assets/css/tailwind.css">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="font-body antialiased bg-neu-bg text-neu-fg">
+  <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#E0E5EC]/80">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+      <a href="/zh/" class="flex items-center gap-3">
+        <img src="/assets/images/app-icon.png" alt="GR Link 应用图标" class="w-10 h-10 rounded-xl neu-extruded-sm">
+        <span class="font-display font-bold text-xl">GR Link</span>
+      </a>
+      <div class="flex items-center gap-5 text-sm font-medium">
+        <a href="/zh/compatible-cameras/" class="text-neu-muted hover:text-neu-accent-dark hidden sm:inline">兼容性</a>
+        <a href="/support.html" class="text-neu-muted hover:text-neu-accent-dark">支持</a>
+        <details class="language-menu"><summary aria-label="选择语言">中文</summary><div class="language-options"><a href="/guide/" lang="en" hreflang="en">English</a><a href="/zh/guide/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">中文</a><a href="/ja/guide/" lang="ja" hreflang="ja">日本語</a><a href="/ko/guide/" lang="ko" hreflang="ko">한국어</a></div></details>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-6xl mx-auto px-6 py-14 md:py-20">
+    <header class="max-w-4xl">
+      <p class="font-display font-bold text-neu-accent-dark mb-4">通用使用指南 · iOS &amp; 鸿蒙 · GR II / III / IIIx / IV</p>
+      <h1 class="font-display font-extrabold text-4xl md:text-6xl tracking-tight leading-tight">GR Link 快速上手指南</h1>
+      <p class="mt-6 text-lg md:text-xl text-neu-muted leading-relaxed">覆盖理光 GR 全系机型的首次配对图解与日常拍摄流程，包含官方菜单路径、相机屏幕示意图，以及最容易踩坑的 GR III / IIIx 与 GR IV 配对方式差异。</p>
+
+      <div class="mt-8 flex flex-wrap gap-3 text-sm font-semibold">
+        <a href="#pairing" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-fg">1. 相机配对</a>
+        <a href="#gr4" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-muted hover:text-neu-accent-dark">GR IV</a>
+        <a href="#gr3" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-muted hover:text-neu-accent-dark">GR III / IIIx</a>
+        <a href="#gr2" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-muted hover:text-neu-accent-dark">GR II</a>
+        <a href="#workflow" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-fg">2. 核心流程</a>
+        <a href="#tips" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-fg">3. 权限与排查</a>
+      </div>
+    </header>
+
+    <!-- ==================== 1. 相机配对 ==================== -->
+    <section id="pairing" class="mt-16" aria-labelledby="pairing-title">
+      <div class="max-w-3xl">
+        <p class="font-display font-bold text-neu-accent-dark text-sm uppercase tracking-wider mb-2">第一步 · 最关键</p>
+        <h2 id="pairing-title" class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">一次配对，之后抬手即连</h2>
+        <p class="mt-4 text-neu-muted leading-relaxed">GR III / IIIx 与 GR IV 的蓝牙认证方式不同，GR II 则通过 Wi-Fi 直连。按下方对应机型操作一次后，以后打开 GR Link 即可自动连接，无需重复配对。</p>
+      </div>
+
+      <!-- GR IV -->
+      <article id="gr4" class="mt-10 rounded-[32px] bg-neu-bg p-6 md:p-10 neu-extruded">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-display font-bold text-2xl md:text-3xl">GR IV / GR IV HDF / GR IV Monochrome</h3>
+          <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-neu-accent/20 text-neu-accent-dark">核对确认即可 · 无需手输密码</span>
+        </div>
+
+        <div class="mt-5 rounded-2xl bg-neu-bg p-4 md:p-5 neu-inset-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-neu-muted">相机菜单路径</p>
+          <p class="mt-1 font-semibold text-neu-fg leading-relaxed">MENU &rarr; 设定（第 6 页）&rarr; 无线通信设定 &rarr; 动作模式（开启）&rarr; 配对 &rarr; 执行配对 &rarr; 跳过 GR WORLD 二维码，连按 OK 至显示 <code class="font-bold">GR_xxxxxx</code></p>
+        </div>
+
+        <div class="mt-5 rounded-2xl bg-neu-accent/15 p-4 md:p-5 border border-neu-accent-dark/20">
+          <p class="font-semibold text-neu-fg">GR IV 最容易踩坑：切勿停留在 GR WORLD 二维码页面！</p>
+          <p class="mt-1 text-sm text-neu-muted leading-relaxed">连按相机 <strong>OK</strong> 键跳过二维码，直到屏幕出现「开始配对 / 设备名 <strong>GR_xxxxxx</strong>」后再在 GR Link 里搜索连接。GR IV 无需手动输入密码，核对双方 6 位验证码一致后，手机点「配对」并在相机按 <strong>OK</strong> 即可完成。</p>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr4-menu-zh.jpg" alt="GR IV 开始配对并显示设备名 GR_7114FB 的相机屏幕" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">1. 跳过二维码，连按 OK 至显示设备名</figcaption>
+          </figure>
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr4-confirm-zh.jpg" alt="GR IV 允许配对确认 6 位验证码并按 OK 的相机屏幕" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">2. 核对 6 位验证码一致，手机点配对并按相机 OK</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- GR III / IIIx -->
+      <article id="gr3" class="mt-10 rounded-[32px] bg-neu-bg p-6 md:p-10 neu-extruded">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-display font-bold text-2xl md:text-3xl">GR III / GR III HDF / GR IIIx / GR IIIx HDF</h3>
+          <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-neu-accent/20 text-neu-accent-dark">手动输入 6 位验证码</span>
+        </div>
+
+        <div class="mt-5 rounded-2xl bg-neu-bg p-4 md:p-5 neu-inset-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-neu-muted">相机菜单路径</p>
+          <p class="mt-1 font-semibold text-neu-fg leading-relaxed">MENU &rarr; 设定（第 6 页）&rarr; 蓝牙设定 &rarr; 动作模式（电源关闭时也连接）&rarr; 配对 &rarr; 执行配对</p>
+        </div>
+
+        <p class="mt-4 text-sm text-neu-muted leading-relaxed">强烈建议将「动作模式」设为<strong>电源关闭时也连接</strong>，这样相机放在包里关机时也能通过蓝牙远程唤醒传图。进入「执行配对」并在 GR Link 选择相机后，在手机弹窗中<strong>手动输入</strong>相机屏幕上显示的 6 位验证码即可。</p>
+
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr3-menu-zh.jpg" alt="GR III 动作模式选择电源关闭时也连接的相机屏幕" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">1. 动作模式选「电源关闭时也连接」</figcaption>
+          </figure>
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr3-code-zh.jpg" alt="GR III 执行配对显示设备名和 6 位验证码的相机屏幕" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">2. 进入「执行配对」查看 6 位验证码并在手机输入</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- GR II -->
+      <article id="gr2" class="mt-10 rounded-[32px] bg-neu-bg p-6 md:p-10 neu-extruded">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-display font-bold text-2xl md:text-3xl">GR II</h3>
+          <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-neu-bg neu-inset-sm text-neu-muted">Wi-Fi 直连 · 无蓝牙</span>
+        </div>
+        <ol class="mt-5 space-y-3 text-neu-muted list-decimal list-inside leading-relaxed">
+          <li>在 GR II 机身开启 Wi-Fi（长按机身侧面 Wi-Fi 键或在菜单中开启无线局域网）。</li>
+          <li>打开手机系统「设置 &rarr; WLAN」，连接相机热点（<code class="text-neu-fg font-semibold">RICOH_…</code>）；若系统提示「当前 WLAN 不可上网」，请选择<strong>使用 / 保持连接</strong>。</li>
+          <li>切回 GR Link 即可自动识别相机，支持相册浏览与原图/RAW 下载、实时取景、HTTP 远程快门及远程关机。</li>
+        </ol>
+      </article>
+
+      <!-- 对比速查 -->
+      <div class="mt-10 rounded-[32px] bg-neu-bg p-6 md:p-10 neu-extruded overflow-x-auto">
+        <h3 class="font-display font-bold text-2xl mb-5">各机型配对方式速查</h3>
+        <table class="w-full text-left min-w-[680px] leading-relaxed text-sm">
+          <thead>
+            <tr class="text-neu-fg border-b border-black/10">
+              <th class="p-3">机型</th>
+              <th class="p-3">相机端关键设置</th>
+              <th class="p-3">验证方式</th>
+              <th class="p-3">关机蓝牙唤醒</th>
+            </tr>
+          </thead>
+          <tbody class="text-neu-muted">
+            <tr class="border-b border-black/5">
+              <th class="p-3 text-neu-fg">GR IV / HDF / Monochrome</th>
+              <td class="p-3">无线通信设定 &rarr; 动作模式：开启（跳过二维码至 <code class="text-neu-fg">GR_xxx</code>）</td>
+              <td class="p-3">核对 6 位码一致 &rarr; 手机点配对 + 相机按 OK</td>
+              <td class="p-3">支持</td>
+            </tr>
+            <tr class="border-b border-black/5">
+              <th class="p-3 text-neu-fg">GR III / IIIx / HDF</th>
+              <td class="p-3">蓝牙设定 &rarr; 动作模式：电源关闭时也连接</td>
+              <td class="p-3">在手机弹窗手动输入 6 位验证码</td>
+              <td class="p-3">支持</td>
+            </tr>
+            <tr>
+              <th class="p-3 text-neu-fg">GR II</th>
+              <td class="p-3">机身开 Wi-Fi 后在手机系统连接热点</td>
+              <td class="p-3">仅需 Wi-Fi 密码（无蓝牙）</td>
+              <td class="p-3">相机硬件不支持</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== 2. 核心流程 ==================== -->
+    <section id="workflow" class="mt-20" aria-labelledby="workflow-title">
+      <div class="max-w-3xl">
+        <p class="font-display font-bold text-neu-accent-dark text-sm uppercase tracking-wider mb-2">第二步 · 日常流程</p>
+        <h2 id="workflow-title" class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">每次出门拍照的四步高频体验</h2>
+        <p class="mt-4 text-neu-muted leading-relaxed">无论使用 iPhone 还是鸿蒙手机，GR Link 都保持一致的直觉操作体验。</p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-neu-accent text-white font-display font-bold flex items-center justify-center shrink-0">1</span>
+            <h3 class="font-display font-bold text-xl">自动重连 · 按需切 Wi-Fi</h3>
+          </div>
+          <p class="text-neu-muted leading-relaxed text-sm">打开 App 自动蓝牙回连并显示机身电量与剩余张数；只在进入相机相册或实时取景时按需开启并加入相机 Wi-Fi，更省电。</p>
+          <div class="mt-auto rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore-zh/01_hero.webp" alt="GR Link 相机连接首页" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-neu-accent text-white font-display font-bold flex items-center justify-center shrink-0">2</span>
+            <h3 class="font-display font-bold text-xl">高效选片 · 批量传原图与 RAW</h3>
+          </div>
+          <p class="text-neu-muted leading-relaxed text-sm">按未下载 / JPEG / RAW 快速筛选，双指捏合切换网格密度，多选时点击照片主体即可全屏看图确认、右上角快选，原片直存系统相册。</p>
+          <div class="mt-auto rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore-zh/02_transfer.webp" alt="GR Link 相机相册选片与传图" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-neu-accent text-white font-display font-bold flex items-center justify-center shrink-0">3</span>
+            <h3 class="font-display font-bold text-xl">手机变身无线取景器</h3>
+          </div>
+          <p class="text-neu-muted leading-relaxed text-sm">低延迟实时预览画面，点按屏幕精准对焦，滑动曝光拨盘调整快门、光圈、ISO 与曝光补偿，并支持全屏取景、定时与间隔拍摄。</p>
+          <div class="mt-auto rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore-zh/03_viewfinder.webp" alt="GR Link 实时取景与曝光拨盘" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-neu-accent text-white font-display font-bold flex items-center justify-center shrink-0">4</span>
+            <h3 class="font-display font-bold text-xl">滑动整理 · 拼图与配方管理</h3>
+          </div>
+          <p class="text-neu-muted leading-relaxed text-sm">上滑把废片暂存回收站，确认前不会误删；挑选几张套用胶片条、参数画框或纸纹底色一键拼图；还能直接从照片读取与管理理光色彩配方。</p>
+          <div class="mt-auto grid grid-cols-2 gap-3 rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore-zh/04_sort.webp" alt="GR Link 滑动整理选片" class="w-full h-auto rounded-xl" loading="lazy">
+            <img src="/assets/images/appstore-zh/05_collage.webp" alt="GR Link 拼图画框模版" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 3. 权限与排查 ==================== -->
+    <section id="tips" class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8" aria-labelledby="tips-title">
+      <article class="rounded-[32px] bg-neu-bg p-8 neu-extruded">
+        <h2 id="tips-title" class="font-display font-bold text-2xl mb-4">权限说明与本地隐私</h2>
+        <p class="text-sm text-neu-muted leading-relaxed mb-4">GR Link 100% 本地直连相机，无需登录账号，不设自有服务器，零统计与广告追踪 SDK。</p>
+        <ul class="space-y-3 text-sm text-neu-muted leading-relaxed list-disc list-inside">
+          <li><strong class="text-neu-fg">蓝牙与本地网络：</strong>用于发现、唤醒相机并与相机局域网直连通信。</li>
+          <li><strong class="text-neu-fg">照片图库：</strong>用于将下载的 JPEG / RAW / 视频原片保存进系统相册与本地整理。</li>
+          <li><strong class="text-neu-fg">位置信息（可选）：</strong>仅在开启照片地理标记或轨迹记录时使用，坐标绝不上传。</li>
+        </ul>
+      </article>
+
+      <article class="rounded-[32px] bg-neu-bg p-8 neu-extruded">
+        <h2 class="font-display font-bold text-2xl mb-4">常见问题快速排查</h2>
+        <ul class="space-y-3 text-sm text-neu-muted leading-relaxed list-disc list-inside">
+          <li><strong class="text-neu-fg">GR IV 搜不到相机：</strong>确认已连按 OK 跳过 GR WORLD 二维码页，屏幕上正显示 <code class="text-neu-fg">GR_xxxxxx</code>。</li>
+          <li><strong class="text-neu-fg">关机状态无法唤醒：</strong>检查相机动作模式已选「电源关闭时也连接」（GR III/IIIx）或「开启」（GR IV），且机身未插着 USB 线。</li>
+          <li><strong class="text-neu-fg">连上 Wi-Fi 却刷不出照片：</strong>系统弹出「当前 WLAN 不可上网」时务必点<strong>使用 / 保持连接</strong>，并确保没有另一台手机同时连着相机。</li>
+          <li><strong class="text-neu-fg">仍无法解决？</strong>可在连接日志页一键导出脱敏诊断包，发送至 <a href="mailto:support@liljackson.org?subject=GR%20Link%20%E4%BD%BF%E7%94%A8%E9%97%AE%E9%A2%98" class="text-neu-accent-dark hover:underline">support@liljackson.org</a>。</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="mt-16 text-center">
+      <h2 class="font-display font-bold text-3xl">开始使用 GR Link</h2>
+      <p class="mt-3 text-neu-muted">免费提供 iOS（需要 iOS 17.2 或更高版本）与 HarmonyOS 版本。</p>
+      <div class="mt-7 flex flex-wrap justify-center gap-4">
+        <a href="https://apps.apple.com/cn/app/gr-link/id6757835191" class="inline-flex px-8 py-4 rounded-2xl bg-neu-accent text-white font-bold neu-extruded neu-btn">在 App Store 下载</a>
+        <a href="/zh/compatible-cameras/" class="inline-flex px-7 py-4 rounded-2xl bg-neu-bg text-neu-fg font-semibold neu-extruded neu-btn">查看机型兼容性</a>
+      </div>
+      <p class="mt-8 text-xs text-neu-muted">GR Link 是独立开发的第三方应用，与 Ricoh Imaging Company, Ltd. 无从属、授权、合作、认可或赞助关系。</p>
+    </section>
+  </main>
+</body>
+</html>

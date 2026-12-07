@@ -30,7 +30,7 @@ Browse the camera's SD card, preview JPEG and DNG files, select multiple images,
 
 ### Manage Image Control recipes
 
-Create, edit, tag, import, export, and share recipes. Recipes can be associated with compatible camera models and synced through the user's private iCloud account. Supported GR IV models can receive recipes in Custom 1/2/3 slots over Bluetooth.
+Create, edit, tag, import, export, and share recipes. Recipes can be associated with compatible camera models, synced through the user's private iCloud account, and applied to supported cameras.
 
 ### Privacy
 

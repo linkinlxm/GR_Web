@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>GR Link ユーザーガイド — Ricoh GR ペアリング手順・ライブビュー・転送</title>
+  <meta name="description" content="iOS・HarmonyOS 共通の GR Link ユーザーガイド。Ricoh GR IV・GR III / IIIx・GR II の初回ペアリング手順、カメラ画面図解、ライブビュー、写真転送、整理・コラージュ、トラブル対処を解説。">
+  <link rel="alternate" hreflang="en" href="https://gr-link.liljackson.org/guide/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://gr-link.liljackson.org/zh/guide/">
+  <link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/guide/">
+  <link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/guide/">
+  <link rel="canonical" href="https://gr-link.liljackson.org/ja/guide/">
+  <link rel="alternate" type="text/markdown" href="https://gr-link.liljackson.org/ja/guide/index.md">
+
+  <meta property="og:title" content="GR Link ユーザーガイド — Ricoh GR ペアリングと基本操作">
+  <meta property="og:description" content="Ricoh GR IV・GR III / IIIx・GR II のペアリング手順と日常の撮影ワークフロー。">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://gr-link.liljackson.org/ja/guide/">
+  <meta property="og:image" content="https://gr-link.liljackson.org/assets/images/app-icon.png">
+
+  <link rel="icon" type="image/png" href="/assets/images/app-icon.png">
+  <link rel="stylesheet" href="/assets/fonts/plus-jakarta.css">
+  <link rel="stylesheet" href="/assets/css/tailwind.css">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="font-body antialiased bg-neu-bg text-neu-fg">
+  <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#E0E5EC]/80">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+      <a href="/ja/" class="flex items-center gap-3">
+        <img src="/assets/images/app-icon.png" alt="GR Link アプリアイコン" class="w-10 h-10 rounded-xl neu-extruded-sm">
+        <span class="font-display font-bold text-xl">GR Link</span>
+      </a>
+      <div class="flex items-center gap-5 text-sm font-medium">
+        <a href="/ja/compatible-cameras/" class="text-neu-muted hover:text-neu-accent-dark hidden sm:inline">対応機種</a>
+        <a href="/support.html" class="text-neu-muted hover:text-neu-accent-dark">サポート</a>
+        <details class="language-menu"><summary aria-label="言語を選択">日本語</summary><div class="language-options"><a href="/guide/" lang="en" hreflang="en">English</a><a href="/zh/guide/" lang="zh-Hans" hreflang="zh-Hans">中文</a><a href="/ja/guide/" lang="ja" hreflang="ja" aria-current="page">日本語</a><a href="/ko/guide/" lang="ko" hreflang="ko">한국어</a></div></details>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-6xl mx-auto px-6 py-14 md:py-20">
+    <header class="max-w-4xl">
+      <p class="font-display font-bold text-neu-accent-dark mb-4">ユーザーガイド · iOS &amp; HarmonyOS · GR II / III / IIIx / IV</p>
+      <h1 class="font-display font-extrabold text-4xl md:text-6xl tracking-tight leading-tight">GR Link はじめてガイド</h1>
+      <p class="mt-6 text-lg md:text-xl text-neu-muted leading-relaxed">Ricoh GR シリーズとの初回ペアリングから、毎日の写真転送・ライブビュー・整理までをまとめた共通ガイドです。GR III / IIIx と GR IV のペアリング方式の違いをカメラ画面付きで解説します。</p>
+
+      <div class="mt-8 flex flex-wrap gap-3 text-sm font-semibold">
+        <a href="#pairing" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-fg">1. ペアリング手順</a>
+        <a href="#gr4" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-muted hover:text-neu-accent-dark">GR IV</a>
+        <a href="#gr3" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-muted hover:text-neu-accent-dark">GR III / IIIx</a>
+        <a href="#gr2" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-muted hover:text-neu-accent-dark">GR II</a>
+        <a href="#workflow" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-fg">2. 基本ワークフロー</a>
+        <a href="#tips" class="px-4 py-2.5 rounded-2xl bg-neu-bg neu-extruded-sm neu-btn text-neu-fg">3. 権限とトラブル対処</a>
+      </div>
+    </header>
+
+    <section id="pairing" class="mt-16" aria-labelledby="pairing-title">
+      <div class="max-w-3xl">
+        <p class="font-display font-bold text-neu-accent-dark text-sm uppercase tracking-wider mb-2">ステップ 1 · 最重要</p>
+        <h2 id="pairing-title" class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">一度ペアリングすれば、次から自動接続</h2>
+        <p class="mt-4 text-neu-muted leading-relaxed">GR III / IIIx と GR IV では Bluetooth 認証手順が異なります（GR II は Wi-Fi 直接接続）。お使いの機種の手順に沿って一度ペアリングすれば、次回からはアプリを開くだけで自動接続します。</p>
+      </div>
+
+      <article id="gr4" class="mt-10 rounded-[32px] bg-neu-bg p-6 md:p-10 neu-extruded">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-display font-bold text-2xl md:text-3xl">GR IV / GR IV HDF / GR IV Monochrome</h3>
+          <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-neu-accent/20 text-neu-accent-dark">確認のみで完了 · コード入力不要</span>
+        </div>
+
+        <div class="mt-5 rounded-2xl bg-neu-bg p-4 md:p-5 neu-inset-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-neu-muted">カメラのメニュー手順</p>
+          <p class="mt-1 font-semibold text-neu-fg leading-relaxed">MENU &rarr; セットアップ（6ページ目）&rarr; 無線通信設定 &rarr; 動作モード（オン）&rarr; ペアリング &rarr; ペアリング実行 &rarr; QR 画面は OK で飛ばし <code class="font-bold">GR_xxxxxx</code> 表示まで進む</p>
+        </div>
+
+        <div class="mt-5 rounded-2xl bg-neu-accent/15 p-4 md:p-5 border border-neu-accent-dark/20">
+          <p class="font-semibold text-neu-fg">GR IV の注意点：GR WORLD の QR コード画面で止めないでください。</p>
+          <p class="mt-1 text-sm text-neu-muted leading-relaxed">QR 画面でカメラの <strong>OK</strong> を押し、デバイス名 <strong>GR_xxxxxx</strong> が表示される待機画面まで進めてからアプリで検索します。コードの手動入力は不要で、双方の 6 桁コード一致を確認してスマホ承認＋カメラの <strong>OK</strong> を押すだけで完了します。</p>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr4-menu-en.jpg" alt="GR IV のデバイス名 GR_7114FB 表示画面（英語表示）" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">1. QR 画面を OK で飛ばし待機画面へ</figcaption>
+          </figure>
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr4-confirm-en.jpg" alt="GR IV の 6 桁認証コード確認画面（英語表示）" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">2. 6 桁コードの一致を確認後、スマホ承認＋カメラ OK</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article id="gr3" class="mt-10 rounded-[32px] bg-neu-bg p-6 md:p-10 neu-extruded">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-display font-bold text-2xl md:text-3xl">GR III / GR III HDF / GR IIIx / GR IIIx HDF</h3>
+          <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-neu-accent/20 text-neu-accent-dark">6 桁コード手動入力</span>
+        </div>
+
+        <div class="mt-5 rounded-2xl bg-neu-bg p-4 md:p-5 neu-inset-sm">
+          <p class="text-xs font-bold uppercase tracking-wider text-neu-muted">カメラのメニュー手順</p>
+          <p class="mt-1 font-semibold text-neu-fg leading-relaxed">MENU &rarr; セットアップ（6ページ目）&rarr; Bluetooth設定 &rarr; 動作モード（電源OFF時も接続）&rarr; ペアリング &rarr; ペアリング実行</p>
+        </div>
+
+        <p class="mt-4 text-sm text-neu-muted leading-relaxed">動作モードを<strong>電源 OFF 時も接続</strong>にすると、カメラの電源を切ったままでも Bluetooth で起動・転送できます。ペアリング実行後にアプリでカメラを選び、カメラ画面の 6 桁の認証コードをスマホ側で手動入力してください。</p>
+
+        <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr3-menu-en.jpg" alt="GR III の動作モード画面（英語表示）" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">1. 動作モードを「電源 OFF 時も接続」に</figcaption>
+          </figure>
+          <figure class="rounded-2xl bg-neu-bg p-4 neu-inset-sm">
+            <img src="/assets/images/guide/gr3-code-en.jpg" alt="GR III のペアリング実行と 6 桁コード画面（英語表示）" class="w-full h-auto rounded-xl border border-black/10" loading="lazy">
+            <figcaption class="mt-3 text-sm font-semibold text-neu-fg text-center">2. 「ペアリング実行」で 6 桁コードを確認しスマホで入力</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article id="gr2" class="mt-10 rounded-[32px] bg-neu-bg p-6 md:p-10 neu-extruded">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-display font-bold text-2xl md:text-3xl">GR II</h3>
+          <span class="px-4 py-1.5 rounded-full text-xs font-bold bg-neu-bg neu-inset-sm text-neu-muted">Wi-Fi 直接接続 · Bluetooth 非搭載</span>
+        </div>
+        <ol class="mt-5 space-y-3 text-neu-muted list-decimal list-inside leading-relaxed">
+          <li>GR II 本体の Wi-Fi をオンにします。</li>
+          <li>スマートフォンの Wi-Fi 設定でカメラのネットワーク（<code class="text-neu-fg font-semibold">RICOH_…</code>）に接続します（インターネット未接続の警告が出たら「接続を維持」を選択）。</li>
+          <li>GR Link に戻ると自動認識され、JPEG / RAW 転送、ライブビュー、HTTP リモートシャッター、電源オフが利用できます。</li>
+        </ol>
+      </article>
+    </section>
+
+    <section id="workflow" class="mt-20" aria-labelledby="workflow-title">
+      <div class="max-w-3xl">
+        <p class="font-display font-bold text-neu-accent-dark text-sm uppercase tracking-wider mb-2">ステップ 2 · 基本ワークフロー</p>
+        <h2 id="workflow-title" class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">撮影から共有までの 4 ステップ</h2>
+        <p class="mt-4 text-neu-muted leading-relaxed">iOS・HarmonyOS 共通のスムーズな撮影ワークフローです。</p>
+      </div>
+      <p class="screenshot-language-note">画面イメージは英語表示の例です。アプリは日本語表示に対応しています。</p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <h3 class="font-display font-bold text-xl">1. 自動再接続と必要なときだけ Wi-Fi 接続</h3>
+          <p class="text-neu-muted leading-relaxed text-sm">アプリを開くと Bluetooth で自動接続。ギャラリーやライブビューを開くときだけカメラ Wi-Fi へ切り替えるため省電力です。</p>
+          <div class="mt-auto rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore/01_hero.webp" alt="GR Link 接続済みカメラ画面" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <h3 class="font-display font-bold text-xl">2. 選んでまとめて JPEG / RAW 転送</h3>
+          <p class="text-neu-muted leading-relaxed text-sm">未ダウンロードや RAW で絞り込み、ピンチでグリッド列数を切替。選択モードのまま写真をタップして全画面確認し、まとめてアルバムへ保存できます。</p>
+          <div class="mt-auto rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore/02_transfer.webp" alt="GR Link 写真転送ギャラリー" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <h3 class="font-display font-bold text-xl">3. スマートフォンをファインダーに</h3>
+          <p class="text-neu-muted leading-relaxed text-sm">ライブビューを見ながらタップでピント合わせ、ダイヤルでシャッター速度・絞り・ISO・露出補正を調整し、セルフタイマーやインターバル撮影も手元で操作できます。</p>
+          <div class="mt-auto rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore/03_viewfinder.webp" alt="GR Link ライブビューと露出ダイヤル" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+
+        <article class="rounded-[32px] bg-neu-bg p-6 md:p-8 neu-extruded flex flex-col gap-5">
+          <h3 class="font-display font-bold text-xl">4. スワイプ整理・コラージュ・レシピ管理</h3>
+          <p class="text-neu-muted leading-relaxed text-sm">上にスワイプして安全に一時ゴミ箱へ振り分け（確認まで実削除されません）。コラージュ作成や写真からのイメージコントロールレシピ読み込みにも対応します。</p>
+          <div class="mt-auto grid grid-cols-2 gap-3 rounded-2xl overflow-hidden neu-inset-sm bg-neu-bg p-2">
+            <img src="/assets/images/appstore/04_sort.webp" alt="GR Link スワイプ整理" class="w-full h-auto rounded-xl" loading="lazy">
+            <img src="/assets/images/appstore/05_collage.webp" alt="GR Link コラージュ" class="w-full h-auto rounded-xl" loading="lazy">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="tips" class="mt-20 grid grid-cols-1 md:grid-cols-2 gap-8" aria-labelledby="tips-title">
+      <article class="rounded-[32px] bg-neu-bg p-8 neu-extruded">
+        <h2 id="tips-title" class="font-display font-bold text-2xl mb-4">権限とプライバシー</h2>
+        <p class="text-sm text-neu-muted leading-relaxed mb-4">アカウント不要・完全ローカル処理。解析 SDK や広告トラッキングは一切含みません。</p>
+        <ul class="space-y-3 text-sm text-neu-muted leading-relaxed list-disc list-inside">
+          <li><strong class="text-neu-fg">Bluetooth・ローカルネットワーク：</strong>カメラの検出・起動・直接通信に使用します。</li>
+          <li><strong class="text-neu-fg">フォトライブラリ：</strong>取り込んだ JPEG / RAW / 動画の保存と整理に使用します。</li>
+          <li><strong class="text-neu-fg">位置情報（任意）：</strong>ジオタグ付与機能を有効にした場合のみ端末内で使用します。</li>
+        </ul>
+      </article>
+
+      <article class="rounded-[32px] bg-neu-bg p-8 neu-extruded">
+        <h2 class="font-display font-bold text-2xl mb-4">よくあるトラブル対処</h2>
+        <ul class="space-y-3 text-sm text-neu-muted leading-relaxed list-disc list-inside">
+          <li><strong class="text-neu-fg">GR IV が見つからない：</strong>GR WORLD の QR 画面を OK でスキップし、<code class="text-neu-fg">GR_xxxxxx</code> が表示されているか確認してください。</li>
+          <li><strong class="text-neu-fg">電源オフ時に起動しない：</strong>動作モードが「電源 OFF 時も接続」（GR III/IIIx）または「オン」（GR IV）であること、USB ケーブルが外れていることを確認してください。</li>
+          <li><strong class="text-neu-fg">Wi-Fi 接続後に写真が読めない：</strong>「インターネット未接続」ダイアログで接続維持を選び、他の端末がカメラに接続していないか確認してください。</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="mt-16 text-center">
+      <h2 class="font-display font-bold text-3xl">GR Link をはじめる</h2>
+      <p class="mt-3 text-neu-muted">無料。iOS 17.2 以降および HarmonyOS に対応。</p>
+      <div class="mt-7 flex flex-wrap justify-center gap-4">
+        <a href="https://apps.apple.com/jp/app/gr-link/id6757835191" class="inline-flex px-8 py-4 rounded-2xl bg-neu-accent text-white font-bold neu-extruded neu-btn">App Store でダウンロード</a>
+        <a href="/ja/compatible-cameras/" class="inline-flex px-7 py-4 rounded-2xl bg-neu-bg text-neu-fg font-semibold neu-extruded neu-btn">対応機種一覧</a>
+      </div>
+      <p class="mt-8 text-xs text-neu-muted">GR Link は独立して開発されたアプリであり、リコーイメージング株式会社とは一切関係ありません。</p>
+    </section>
+  </main>
+</body>
+</html>

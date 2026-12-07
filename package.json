@@ -6,7 +6,8 @@
     "build:css": "tailwindcss -i src/input.css -o assets/css/tailwind.css --minify",
     "watch:css": "tailwindcss -i src/input.css -o assets/css/tailwind.css --watch",
     "validate:geo": "node scripts/validate-geo.mjs",
-    "check": "npm run build:css && npm run validate:geo"
+    "security:check": "node scripts/security-check.mjs",
+    "check": "npm run build:css && npm run validate:geo && npm run security:check"
   },
   "devDependencies": {
     "tailwindcss": "^3.4.0"

@@ -6,10 +6,18 @@
 
 - [Product overview](https://gr-link.liljackson.org/index.md)
 - [Download on the App Store](https://apps.apple.com/us/app/gr-link/id6757835191)
+- [User guide (pairing & workflows)](https://gr-link.liljackson.org/guide/index.md)
+- [Chinese user guide](https://gr-link.liljackson.org/zh/guide/index.md)
+- [Japanese user guide](https://gr-link.liljackson.org/ja/guide/index.md)
+- [Korean user guide](https://gr-link.liljackson.org/ko/guide/index.md)
 - [Supported cameras](https://gr-link.liljackson.org/compatible-cameras/index.md)
 - [Support](https://gr-link.liljackson.org/support.md)
 - [Privacy policy](https://gr-link.liljackson.org/privacy.html)
 - [Chinese overview](https://gr-link.liljackson.org/zh/index.md)
+- [Japanese overview](https://gr-link.liljackson.org/ja/index.md)
+- [Japanese camera compatibility](https://gr-link.liljackson.org/ja/compatible-cameras/index.md)
+- [Korean overview](https://gr-link.liljackson.org/ko/index.md)
+- [Korean camera compatibility](https://gr-link.liljackson.org/ko/compatible-cameras/index.md)
 
 ## Feature documentation
 

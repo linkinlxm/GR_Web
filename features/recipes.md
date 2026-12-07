@@ -12,9 +12,9 @@ GR Link provides a library for creating, editing, importing, exporting, organizi
 - Sync recipes and preferences through the user's private iCloud container.
 - Find recipes through Spotlight and use supported recipe actions in Siri and Shortcuts.
 
-## Push recipes to GR IV
+## Apply recipes to supported cameras
 
-On supported GR IV cameras, GR Link can write a recipe to the camera's Custom 1, Custom 2, or Custom 3 slot over Bluetooth. GR Link reads the result back to confirm the write. Availability depends on the precise GR IV model, recipe parameters, and camera firmware.
+Supported cameras can receive compatible recipes from GR Link. Availability depends on the precise camera model, recipe parameters, and firmware.
 
 ## Privacy
 
