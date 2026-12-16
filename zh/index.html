@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
 <head>
+  <meta name="google" content="notranslate">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-V/g3XGgmNRXKE706P/iGxzbatdevd/svFrctupWvqtE='; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>GR Link — 理光 GR 相机的免费 iPhone 伴侣应用</title>
-  <meta name="description" content="GR Link 支持理光 GR II 到 GR IV 系列相机，提供远程控制、实时取景、JPEG/DNG 照片传输、地理标记和配方管理。">
+  <title>GR Link — 理光 GR 相机免费伴侣应用（iPhone、Apple Watch 与鸿蒙）</title>
+  <meta name="description" content="GR Link 支持理光 GR II 到 GR IV 系列相机，提供 iPhone、Apple Watch 与鸿蒙原生应用，支持远程控制、实时取景、JPEG/DNG 传输、GR 拼图边框与配方管理。">
   <link rel="alternate" hreflang="en" href="https://gr-link.liljackson.org/">
   <link rel="alternate" hreflang="zh-Hans" href="https://gr-link.liljackson.org/zh/">
   <link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/">
@@ -16,16 +17,19 @@
   <link rel="alternate" type="text/markdown" href="https://gr-link.liljackson.org/zh/index.md">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="GR Link — 理光 GR 相机的免费 iPhone 伴侣应用">
-  <meta property="og:description" content="连接、控制并传输 Ricoh GR II 到 GR IV 系列相机中的照片。">
+  <meta property="og:title" content="GR Link — 理光 GR 相机免费伴侣应用">
+  <meta property="og:description" content="在 iPhone、Apple Watch 与鸿蒙手机上连接、控制、加框并传输理光 GR II 到 GR IV 相机照片。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gr-link.liljackson.org/zh/">
-  <meta property="og:image" content="https://gr-link.liljackson.org/assets/images/app-icon.png">
+  <meta property="og:image" content="https://gr-link.liljackson.org/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="GR Link — 理光 GR 相机的免费 iPhone 伴侣应用">
-  <meta name="twitter:description" content="连接、控制并传输 Ricoh GR II 到 GR IV 系列相机中的照片。">
+  <meta name="twitter:title" content="GR Link — 理光 GR 相机免费伴侣应用">
+  <meta name="twitter:description" content="在 iPhone、Apple Watch 与鸿蒙手机上连接、控制、加框并传输理光 GR II 到 GR IV 相机照片。">
+  <meta name="twitter:image" content="https://gr-link.liljackson.org/assets/images/og-image.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="../assets/images/app-icon.png">
@@ -38,6 +42,29 @@
 
   <!-- Custom Styles -->
   <link rel="stylesheet" href="../assets/css/styles.css">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "GR Link",
+    "operatingSystem": "iOS, watchOS, HarmonyOS",
+    "applicationCategory": "PhotographyApplication",
+    "description": "免费、独立开发的理光 GR II 到 GR IV 系列相机伴侣应用，支持 iPhone、Apple Watch 与鸿蒙，提供远程控制、实时取景、JPEG/DNG 传输、GR 拼图边框、地理标记、影像配方与可选 iCloud 同步。",
+    "softwareVersion": "1.20.12",
+    "requirements": "需要 iOS 17.2 或更高版本，或 HarmonyOS NEXT",
+    "url": "https://gr-link.liljackson.org/zh/",
+    "image": "https://gr-link.liljackson.org/assets/images/og-image.png",
+    "installUrl": "https://apps.apple.com/us/app/gr-link/id6757835191",
+    "downloadUrl": "https://apps.apple.com/us/app/gr-link/id6757835191",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "CNY"
+    }
+  }
+  </script>
 </head>
 <body class="font-body antialiased">
 
@@ -58,12 +85,12 @@
         <a href="/zh/compatible-cameras/" class="nav-link text-neu-muted hover:text-neu-accent-dark font-medium">兼容性</a>
         <a href="#recipes" class="nav-link text-neu-muted hover:text-neu-accent-dark font-medium">配方</a>
         <a href="#download" class="nav-link text-neu-muted hover:text-neu-accent-dark font-medium">下载</a>
-        <details class="language-menu"><summary aria-label="选择语言">中文</summary><div class="language-options"><a href="/" lang="en" hreflang="en">English</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">中文</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a></div></details>
+        <details class="language-menu notranslate" translate="no"><summary aria-label="选择语言">中文</summary><div class="language-options"><a href="/" lang="en" hreflang="en">English</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">中文</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a></div></details>
       </div>
 
       <!-- Mobile: Lang toggle + Hamburger -->
       <div class="flex md:hidden items-center gap-3">
-        <details class="language-menu"><summary aria-label="选择语言">中文</summary><div class="language-options"><a href="/" lang="en" hreflang="en">English</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">中文</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a></div></details>
+        <details class="language-menu notranslate" translate="no"><summary aria-label="选择语言">中文</summary><div class="language-options"><a href="/" lang="en" hreflang="en">English</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">中文</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a></div></details>
         <button id="menu-btn" class="w-12 h-12 flex items-center justify-center rounded-2xl neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent" aria-label="切换菜单">
           <svg id="menu-icon" class="w-6 h-6 text-neu-fg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
@@ -98,22 +125,22 @@
       <!-- Text -->
       <div class="flex-1 text-center md:text-left">
         <h1 class="font-display font-extrabold text-5xl md:text-7xl tracking-tight text-neu-fg leading-tight">
-          <span>你的 GR 相机，</span><br><span class="text-neu-accent-dark">更进一步。</span>
+          <span>你的 GR，</span><br><span class="text-neu-accent-dark">自在相连。</span>
         </h1>
         <p class="mt-6 text-lg md:text-xl text-neu-muted max-w-lg mx-auto md:mx-0">
-          免费、独立开发的 Ricoh GR II、GR III、GR IIIx 与 GR IV 系列 iOS 伴侣应用。远程控制、实时取景、照片传输、配方等功能，尽在 iPhone。
+          免费、独立开发的 Ricoh GR II、GR III、GR IIIx 与 GR IV 伴侣应用，支持 iPhone、Apple Watch 与鸿蒙。实时取景、远程快门、照片传输、GR 拼图边框与配方一站配齐。
         </p>
         <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
           <a href="https://apps.apple.com/us/app/gr-link/id6757835191" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-neu-accent text-white font-bold text-lg neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent-dark focus:ring-offset-2 focus:ring-offset-neu-bg">
             <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-            <span>在 App Store 下载</span>
+            <span>App Store 下载</span>
           </a>
-          <a href="#features" class="inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-neu-bg text-neu-fg font-bold text-lg neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent focus:ring-offset-2 focus:ring-offset-neu-bg">
-            <span>查看功能</span>
+          <a href="https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-neu-bg text-neu-fg font-bold text-lg neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent focus:ring-offset-2 focus:ring-offset-neu-bg">
+            <span>华为应用市场（鸿蒙）</span>
           </a>
         </div>
         <p class="mt-4 text-sm text-neu-muted">
-          <span>想抢先体验新功能？</span>
+          <span>想抢先体验 iOS 与 Apple Watch 新功能？</span>
           <a href="https://testflight.apple.com/join/vruef1Bd" target="_blank" rel="noopener" class="text-neu-accent-dark hover:underline font-medium">加入 TestFlight 测试版 →</a>
         </p>
       </div>
@@ -122,10 +149,7 @@
       <div class="flex-1 flex justify-center">
         <div class="relative">
           <div class="hero-framed w-72 md:w-96 animate-float">
-            <picture>
-              <source type="image/webp" srcset="../assets/images/hero/dashboard-zh.webp">
-              <img src="../assets/images/hero/dashboard-zh.png" alt="GR Link 首页：iPhone 上已连接的理光 GR 相机" width="704" height="1434">
-            </picture>
+            <img src="/assets/images/hero/liveview-portrait-zh.webp" alt="GR Link 实时取景与远程控制界面" width="704" height="1434">
           </div>
           <!-- Small decorative circle -->
           <div class="deco-circle w-20 h-20 neu-extruded-sm absolute -bottom-6 -left-6 opacity-50"></div>
@@ -139,51 +163,33 @@
     <div class="max-w-7xl mx-auto px-6">
       <div class="text-center mb-12 scroll-reveal">
         <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-neu-fg">应用一览</h2>
-        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto">七张截图 · 一款应用 —— 从配对相机到隐私直连。</p>
+        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto">从相机连接、后台传图、实时取景，到拼图边框、配方管理与地理标记。</p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+      <div class="screenshots-grid grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" srcset="../assets/images/appstore-zh/01_hero.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — 你的 GR 连上 iPhone" src="../assets/images/appstore-zh/01_hero.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — 你的 GR 连上 iPhone" src="/assets/images/appstore-zh/01_hero.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" srcset="../assets/images/appstore-zh/02_transfer.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — 后台传图，灵动岛显示进度" src="../assets/images/appstore-zh/02_transfer.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — 后台传图，灵动岛显示进度" src="/assets/images/appstore-zh/02_transfer.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" srcset="../assets/images/appstore-zh/03_viewfinder.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — 横屏取景与拨盘控制" src="../assets/images/appstore-zh/03_viewfinder.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — 横屏取景与拨盘控制" src="/assets/images/appstore-zh/03_viewfinder.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" srcset="../assets/images/appstore-zh/04_sort.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — 滑动整理照片" src="../assets/images/appstore-zh/04_sort.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — 滑动整理照片" src="/assets/images/appstore-zh/04_sort.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" srcset="../assets/images/appstore-zh/05_collage.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — 拼图与取色器" src="../assets/images/appstore-zh/05_collage.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — 拼图与取色器" src="/assets/images/appstore-zh/05_collage.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" srcset="../assets/images/appstore-zh/06_recipes.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — 影像配方" src="../assets/images/appstore-zh/06_recipes.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — 影像配方" src="/assets/images/appstore-zh/06_recipes.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" srcset="../assets/images/appstore-zh/07_privacy.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — 隐私优先的直连" src="../assets/images/appstore-zh/07_privacy.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — 隐私优先的直连" src="/assets/images/appstore-zh/07_privacy.webp">
+        </div>
+        <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — GPS 同步与离线位置记录" src="/assets/images/appstore-zh/08_location.webp">
         </div>
       </div>
 
@@ -200,55 +206,68 @@
     <div class="max-w-7xl mx-auto px-6">
       <div class="text-center mb-16 scroll-reveal">
         <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-neu-fg">你的 GR 所需的一切</h2>
-        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto">专为 Ricoh GR 摄影师设计的强大功能。</p>
+        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto">专为理光 GR 摄影师打造 —— 从腕间隐蔽街拍到全系列机身拼图边框。</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
-        <!-- Feature 1: Remote Control -->
+        <!-- Feature 1: Remote Control & BLE Shutter -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
           <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
             <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
             </svg>
           </div>
-          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">远程控制</h3>
-          <p class="text-neu-muted">通过 WiFi 实时取景，在 iPhone 上控制快门、光圈、ISO 和曝光补偿。</p>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">实时取景与蓝牙快门</h3>
+          <p class="text-neu-muted">支持免 Wi-Fi 蓝牙低功耗快门，也可开启 Wi-Fi 实时取景，调节快门、光圈、ISO、曝光补偿与点按对焦。</p>
         </div>
 
-        <!-- Feature 2: Photo Gallery -->
+        <!-- Feature 2: Apple Watch Companion -->
+        <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
+          <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <rect x="6" y="6" width="12" height="12" rx="3" stroke-width="2"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 6V3h6v3M9 18v3h6v-3M12 9v3l2 1"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">Apple Watch 伴侣</h3>
+          <p class="text-neu-muted">抬腕即可盲拍：支持蓝牙快门、黑屏倒计时、B 门与间隔拍摄、实时取景触控对焦以及成片快速回看。</p>
+        </div>
+
+        <!-- Feature 3: Photo Gallery & Transfer -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
           <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
             <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
             </svg>
           </div>
-          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">照片画廊</h3>
-          <p class="text-neu-muted">浏览、预览并批量下载相机中的照片到 iPhone。</p>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">照片画廊与后台传图</h3>
+          <p class="text-neu-muted">流畅浏览 JPEG 与 DNG 原片，滑动快速选片，并支持后台批量传输与灵动岛实时进度展示。</p>
         </div>
 
-        <!-- Feature 3: Recipes -->
+        <!-- Feature 4: GR Collage Frames -->
+        <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
+          <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="16" rx="2" stroke-width="2"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15h18M8 18h4M15 18h1"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">GR 机身拼图边框</h3>
+          <p class="text-neu-muted">内置 9 款正视理光 GR 机身素材（GR II 至 GR IV Monochrome）、自动 EXIF 参数底栏与 4 档画幅边距。</p>
+        </div>
+
+        <!-- Feature 5: Recipes -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
           <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
             <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
             </svg>
           </div>
-          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">配方</h3>
-          <p class="text-neu-muted">从照片导入、存储和管理自定义图像配方，轻松整理你的 GR 风格。</p>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">影像配方管理</h3>
+          <p class="text-neu-muted">从成片提取、整理与分享自定义图像配方，支持 .grrecipe 配方包导入，并可将配方直接推送到 GR IV。</p>
         </div>
 
-        <!-- Feature 4: BLE Shutter -->
-        <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
-          <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
-            <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-            </svg>
-          </div>
-          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">BLE 快门</h3>
-          <p class="text-neu-muted">通过蓝牙低功耗无线拍照 — 无需 WiFi 连接。</p>
-        </div>
-
-        <!-- Feature 5: Multi-Camera -->
+        <!-- Feature 6: Multi-Camera & HarmonyOS -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
           <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
             <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -256,8 +275,8 @@
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
             </svg>
           </div>
-          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">多机管理</h3>
-          <p class="text-neu-muted">管理 GR II、GR III、GR IIIx 和 GR IV 系列的多台相机，并按机型显示可用功能。</p>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">多机管理与跨平台支持</h3>
+          <p class="text-neu-muted">同时管理多台 GR II 至 GR IV 机身，支持 GPS 轨迹同步、可选私有 iCloud 同步，现已原生支持 iOS 与鸿蒙。</p>
         </div>
       </div>
     </div>
@@ -302,14 +321,14 @@
 
   <!-- ==================== DOWNLOAD CTA ==================== -->
   <section id="download" class="py-20 md:py-32">
-    <div class="max-w-5xl mx-auto px-6">
+    <div class="max-w-6xl mx-auto px-6">
       <div class="scroll-reveal text-center mb-12">
         <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-neu-fg">准备好连接了吗？</h2>
-        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto">GR Link 已在全球 App Store 上架，包括中国大陆。想第一时间用上新功能？加入 TestFlight 测试版。</p>
+        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto">GR Link 现已上架全球 App Store（含中国大陆及 Apple Watch）与华为应用市场（鸿蒙版）。想第一时间试用新功能？可加入 TestFlight。</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-        <!-- Card 1: App Store (primary, for global users) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+        <!-- Card 1: App Store -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 md:p-10 neu-extruded flex flex-col">
           <div class="flex items-center gap-3 mb-4">
             <div class="w-12 h-12 rounded-2xl neu-inset-deep flex items-center justify-center shrink-0">
@@ -317,16 +336,36 @@
             </div>
             <div>
               <h3 class="font-display font-bold text-xl text-neu-fg">App Store</h3>
-              <p class="text-sm text-neu-muted">推荐 —— 全球用户</p>
+              <p class="text-sm text-neu-muted">iPhone 与 Apple Watch</p>
             </div>
           </div>
-          <p class="text-neu-muted mb-6 flex-grow">全球 App Store 均可下载，包括中国大陆。自动更新，遵循 App Store 标准隐私规范。</p>
+          <p class="text-neu-muted mb-6 flex-grow">全球 App Store 均可免费下载（含中国大陆），内置 Apple Watch 伴侣应用，支持自动更新与标准隐私规范。</p>
           <a href="https://apps.apple.com/us/app/gr-link/id6757835191" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-neu-accent text-white font-bold neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent-dark focus:ring-offset-2 focus:ring-offset-neu-bg">
             <span>在 App Store 下载</span>
           </a>
         </div>
 
-        <!-- Card 2: TestFlight (early-access beta) -->
+        <!-- Card 2: Huawei AppGallery (HarmonyOS) -->
+        <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 md:p-10 neu-extruded flex flex-col">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-12 h-12 rounded-2xl neu-inset-deep flex items-center justify-center shrink-0">
+              <svg class="w-7 h-7 text-neu-accent-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="5" y="2" width="14" height="20" rx="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 18h4"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-xl text-neu-fg">华为应用市场</h3>
+              <p class="text-sm text-neu-muted">HarmonyOS NEXT 原生版</p>
+            </div>
+          </div>
+          <p class="text-neu-muted mb-6 flex-grow">专为鸿蒙直板机与折叠屏原生打造，支持蓝牙唤醒、Wi-Fi 传图、实时取景、配方管理、GPS 轨迹与 GR 拼图边框。</p>
+          <a href="https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-neu-bg text-neu-fg font-bold neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent focus:ring-offset-2 focus:ring-offset-neu-bg">
+            <span>前往华为应用市场</span>
+          </a>
+        </div>
+
+        <!-- Card 3: TestFlight -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 md:p-10 neu-extruded flex flex-col">
           <div class="flex items-center gap-3 mb-4">
             <div class="w-12 h-12 rounded-2xl neu-inset-deep flex items-center justify-center shrink-0">
@@ -334,17 +373,17 @@
             </div>
             <div>
               <h3 class="font-display font-bold text-xl text-neu-fg">TestFlight 测试版</h3>
-              <p class="text-sm text-neu-muted">抢先体验 —— 第一时间用上新功能</p>
+              <p class="text-sm text-neu-muted">抢先体验 —— iOS 与 watchOS</p>
             </div>
           </div>
-          <p class="text-neu-muted mb-6 flex-grow">在新功能上架 App Store 之前抢先试用。测试版通过 Apple 官方 TestFlight 安装，稳定性可能不及正式版。</p>
+          <p class="text-neu-muted mb-6 flex-grow">在新功能上架 App Store 之前抢先试用 iPhone 与 Apple Watch 测试版，通过 Apple 官方 TestFlight 安装。</p>
           <a href="https://testflight.apple.com/join/vruef1Bd" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-neu-bg text-neu-fg font-bold neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent focus:ring-offset-2 focus:ring-offset-neu-bg">
             <span>加入 TestFlight 测试</span>
           </a>
         </div>
       </div>
 
-      <p class="mt-8 text-center text-sm text-neu-muted">需要 iOS 17.2 或更高版本。免费。</p>
+      <p class="mt-8 text-center text-sm text-neu-muted">需要 iOS 17.2 或更高版本（含 Apple Watch 伴侣），或 HarmonyOS NEXT。完全免费。</p>
     </div>
   </section>
 
@@ -357,7 +396,8 @@
         <div class="flex items-center gap-6">
           <a href="/zh/compatible-cameras/" class="hover:text-neu-accent-dark transition-colors">支持的相机</a>
           <a href="/support.html" class="hover:text-neu-accent-dark transition-colors">支持</a>
-          <a href="/privacy.html" class="hover:text-neu-accent-dark transition-colors">隐私政策</a>
+          <a href="/privacy.html" class="hover:text-neu-accent-dark transition-colors">iOS 隐私政策</a>
+          <a href="/harmonyos/privacy-zh.html" class="hover:text-neu-accent-dark transition-colors">鸿蒙隐私政策</a>
         </div>
       </div>
       <p class="text-center mt-4 text-xs text-neu-muted">GR Link 与 Ricoh Imaging Company, Ltd. 无关，也未获其认可。</p>

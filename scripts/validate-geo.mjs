@@ -121,13 +121,38 @@ for (const [lang, prefix] of localeRoutes) {
       if (data.softwareVersion !== product.currentDocumentedVersion) errors.push(`${file}: software version differs from canonical product data`);
       if (data.url !== `https://gr-link.liljackson.org/${prefix}`) errors.push(`${file}: JSON-LD URL differs from canonical`);
     }
+    if (!html.includes('class="language-menu notranslate" translate="no"')) {
+      errors.push(`${file}: language names may be translated`);
+    }
+    if (!family) {
+      const imageLocale = lang === 'zh-Hans' ? 'zh' : lang;
+      const assetBase = `assets/images/appstore${imageLocale === 'en' ? '' : `-${imageLocale}`}`;
+      for (const name of ['01_hero', '02_transfer', '03_viewfinder', '04_sort', '05_collage', '06_recipes', '07_privacy', '08_location']) {
+        if (!html.includes(`${assetBase}/${name}.webp`)) errors.push(`${file}: missing localized marketing image ${name}`);
+        try {
+          await access(join(root, `${assetBase}/${name}.webp`));
+        } catch {
+          errors.push(`${file}: missing marketing asset ${name}.webp`);
+        }
+      }
+      if (!html.includes(`assets/images/hero/liveview-portrait-${imageLocale}.webp`)) {
+        errors.push(`${file}: missing localized live-view hero`);
+      }
+      if (html.includes('screenshot-language-note')) {
+        errors.push(`${file}: stale English screenshot notice`);
+      }
+    }
     if (lang === 'ja' || lang === 'ko') {
       if (!html.includes('17.2')) errors.push(`${file}: missing minimum iOS version`);
       if (html.includes('i18n.js')) errors.push(`${file}: static locale must not load client translation`);
       const store = lang === 'ja' ? 'jp' : 'kr';
       if (!html.includes(`https://apps.apple.com/${store}/app/gr-link/id6757835191`)) errors.push(`${file}: incorrect App Store region`);
       if (!family) {
-        if (!html.includes('screenshot-language-note')) errors.push(`${file}: missing English screenshot notice`);
+        const markdownFile = `${prefix}index.md`;
+        const markdown = await readFile(join(root, markdownFile), 'utf8');
+        if (/掲載画像は英語版の画面です|표시된 스크린샷은 영어 인터페이스입니다/.test(markdown)) {
+          errors.push(`${markdownFile}: stale English screenshot notice`);
+        }
         if (!html.includes('https://testflight.apple.com/join/vruef1Bd')) errors.push(`${file}: missing beta link`);
         if (!html.includes('/assets/downloads/GR_Link_Recipes.grrecipe')) errors.push(`${file}: missing recipe download`);
         for (const camera of product.supportedCameras) {

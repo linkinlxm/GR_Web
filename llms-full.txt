@@ -1,15 +1,16 @@
 # GR Link full product knowledge
 
-Last verified: 2026-08-10
-Documented product version: 1.18.0
+Last verified: 2026-12-16
+Documented product version: 1.20.12
 Official website: https://gr-link.liljackson.org/
-App Store: https://apps.apple.com/us/app/gr-link/id6757835191
+App Store (iOS & Apple Watch): https://apps.apple.com/us/app/gr-link/id6757835191
+Huawei AppGallery (HarmonyOS NEXT): https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink
 
 ## Canonical description
 
-GR Link is a free, independent iOS companion application for Ricoh GR II through GR IV cameras. It connects an iPhone directly to a supported camera over Bluetooth and/or the camera's local Wi-Fi network. Its main capabilities are remote shooting, live view, JPEG and DNG browsing and transfer, optional geotagging, Image Control recipe management, and private iCloud synchronization.
+GR Link is a free, independent companion application for Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS NEXT. It connects directly to a supported camera over Bluetooth and/or the camera's local Wi-Fi network. Its main capabilities are remote shooting, live view, Apple Watch wrist control (BLE shutter, countdown/Bulb & interval timers, Live View Touch AF, Quick Review), JPEG and DNG browsing and transfer, GR collage frames (9 straight-on Ricoh GR bodies, automatic EXIF metadata bands, and 4-level margins), optional geotagging, Image Control recipe management, and optional private iCloud synchronization.
 
-GR Link requires iOS 17.2 or later. The app is independently developed. It is not made by, affiliated with, endorsed by, or sponsored by Ricoh Imaging Company, Ltd. “Ricoh” and “GR” are trademarks of their respective owners and are used only to describe camera compatibility.
+GR Link requires iOS 17.2 or later (Apple Watch companion included) or HarmonyOS NEXT. The app is independently developed. It is not made by, affiliated with, endorsed by, or sponsored by Ricoh Imaging Company, Ltd. “Ricoh” and “GR” are trademarks of their respective owners and are used only to describe camera compatibility.
 
 ## Supported cameras
 

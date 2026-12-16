@@ -1,8 +1,8 @@
-# GR Link — Ricoh GR companion app for iPhone
+# GR Link — Ricoh GR companion app for iPhone, Apple Watch & HarmonyOS
 
-> GR Link is a free, independent iOS companion for Ricoh GR II through GR IV cameras. It connects directly to a camera over Bluetooth and Wi-Fi for remote shooting, live view, photo transfer, geotagging, and Image Control recipe management.
+> GR Link is a free, independent companion for Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS. It connects directly to a camera over Bluetooth and Wi-Fi for remote shooting, live view, photo transfer, GR collage frames, geotagging, and Image Control recipe management.
 
-GR Link requires iOS 17.2 or later. It is available from the [Apple App Store](https://apps.apple.com/us/app/gr-link/id6757835191). The app does not upload photos, recipes, camera credentials, or location data to a server operated by GR Link. Optional recipe and preference sync uses the user's private iCloud container.
+GR Link requires iOS 17.2 or later (with Apple Watch companion included) or HarmonyOS NEXT. It is available from the [Apple App Store](https://apps.apple.com/us/app/gr-link/id6757835191) and [Huawei AppGallery](https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink). The app does not upload photos, recipes, camera credentials, or location data to a server operated by GR Link. Optional recipe and preference sync uses the user's private iCloud container.
 
 ## Supported cameras
 

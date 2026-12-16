@@ -1,8 +1,8 @@
-# GR Link — 理光 GR 相机的免费 iPhone 伴侣应用
+# GR Link — 理光 GR 相机的免费伴侣应用（iPhone、Apple Watch 与鸿蒙）
 
-> GR Link 是一款免费、独立开发的 iOS 应用，支持 Ricoh GR II 到 GR IV 系列相机，可通过蓝牙和 Wi-Fi 提供远程控制、实时取景、JPEG/DNG 照片传输、地理标记和影像配方管理。
+> GR Link 是一款免费、独立开发的理光 GR II 到 GR IV 系列相机伴侣应用，支持 iPhone、Apple Watch 与鸿蒙（HarmonyOS NEXT），通过蓝牙和 Wi-Fi 提供远程控制、实时取景、JPEG/DNG 照片传输、GR 机身拼图边框、地理标记和影像配方管理。
 
-GR Link 需要 iOS 17.2 或更高版本，可以从 [Apple App Store](https://apps.apple.com/us/app/gr-link/id6757835191) 下载。应用不会把照片、配方、相机连接信息或位置信息上传至 GR Link 运营的服务器。可选的配方与偏好同步使用用户自己的私有 iCloud 容器。
+GR Link 支持 iOS 17.2 或更高版本（含 Apple Watch 伴侣）以及 HarmonyOS NEXT，可从 [Apple App Store](https://apps.apple.com/us/app/gr-link/id6757835191) 或 [华为应用市场](https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink) 免费下载。应用不会把照片、配方、相机连接信息或位置信息上传至 GR Link 运营的服务器。可选的配方与偏好同步使用用户自己的私有 iCloud 容器。
 
 ## 支持的相机
 

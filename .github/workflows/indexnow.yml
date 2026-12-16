@@ -1,0 +1,63 @@
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Submit every sitemap URL, not just changed pages
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Run tests
+        run: node --test 'scripts/*.test.mjs'
+
+      # Pages builds from main on its own; submit only after this commit is live.
+      - name: Wait for GitHub Pages deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in $(seq 1 40); do
+            build=$(gh api "repos/${GITHUB_REPOSITORY}/pages/builds/latest" --jq '.commit + " " + .status')
+            echo "Pages build: $build"
+            if [ "$build" = "${GITHUB_SHA} built" ]; then exit 0; fi
+            case "$build" in "${GITHUB_SHA} errored") echo "Pages build failed"; exit 1;; esac
+            sleep 15
+          done
+          echo "Timed out waiting for the Pages deploy of ${GITHUB_SHA}"
+          exit 1
+
+      - name: Submit changed pages
+        if: github.event_name == 'push'
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          base="$BEFORE"
+          if ! git cat-file -e "$base^{commit}" 2>/dev/null; then base="${GITHUB_SHA}~1"; fi
+          git diff --name-only --diff-filter=AM "$base" "$GITHUB_SHA" | xargs node scripts/indexnow.mjs
+
+      - name: Submit all sitemap pages
+        if: github.event_name == 'workflow_dispatch'
+        run: node scripts/indexnow.mjs ${{ inputs.all && '--all' || '' }}

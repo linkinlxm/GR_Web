@@ -300,3 +300,9 @@ footer .flex.items-center.gap-6 { flex-wrap: wrap; justify-content: center; }
   .md\:py-20 { padding-top: 5rem; padding-bottom: 5rem; }
   .md\:text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
 }
+
+@media (min-width: 1024px) {
+  .screenshots-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

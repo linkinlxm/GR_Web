@@ -7,7 +7,10 @@
     "watch:css": "tailwindcss -i src/input.css -o assets/css/tailwind.css --watch",
     "validate:geo": "node scripts/validate-geo.mjs",
     "security:check": "node scripts/security-check.mjs",
-    "check": "npm run build:css && npm run validate:geo && npm run security:check"
+    "build:og": "\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --hide-scrollbars --allow-file-access-from-files --window-size=1200,630 --screenshot=assets/images/og-image.png \"file://$PWD/scripts/og/og-image.html\"",
+    "indexnow": "node scripts/indexnow.mjs",
+    "test": "node --test \"scripts/*.test.mjs\"",
+    "check": "npm run build:css && npm run validate:geo && npm run security:check && npm test"
   },
   "devDependencies": {
     "tailwindcss": "^3.4.0"

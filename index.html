@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta name="google" content="notranslate">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DLOn2yTI/X8Ago6dFmxox9CrD3TNPkXh2WH8HA7Z06A='; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K5At/JYkukbX1Si+I5opB7UUoQGaSCA6E0WzkG1mGtY='; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>GR Link — Free Ricoh GR Companion App for iPhone</title>
-  <meta name="description" content="GR Link is a free, independent iOS companion for Ricoh GR II through GR IV cameras, with remote control, live view, JPEG/DNG transfer, geotagging, recipes, and iCloud sync.">
+  <title>GR Link — Free Ricoh GR Companion App for iPhone, Apple Watch &amp; HarmonyOS</title>
+  <meta name="description" content="GR Link is a free, independent companion for Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS — with remote control, live view, JPEG/DNG transfer, GR collage frames, recipes, and optional iCloud sync.">
   <link rel="alternate" hreflang="en" href="https://gr-link.liljackson.org/">
   <link rel="alternate" hreflang="zh-Hans" href="https://gr-link.liljackson.org/zh/">
   <link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/">
@@ -16,16 +17,19 @@
   <link rel="alternate" type="text/markdown" href="https://gr-link.liljackson.org/index.md">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="GR Link — Free Ricoh GR Companion App for iPhone">
-  <meta property="og:description" content="Connect, control, and transfer photos from Ricoh GR II through GR IV cameras.">
+  <meta property="og:title" content="GR Link — Free Ricoh GR Companion App">
+  <meta property="og:description" content="Connect, control, frame, and transfer photos from Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://gr-link.liljackson.org">
-  <meta property="og:image" content="https://gr-link.liljackson.org/assets/images/app-icon.png">
+  <meta property="og:url" content="https://gr-link.liljackson.org/">
+  <meta property="og:image" content="https://gr-link.liljackson.org/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="GR Link — Free Ricoh GR Companion App for iPhone">
-  <meta name="twitter:description" content="Connect, control, and transfer photos from Ricoh GR II through GR IV cameras.">
+  <meta name="twitter:title" content="GR Link — Free Ricoh GR Companion App">
+  <meta name="twitter:description" content="Connect, control, frame, and transfer photos from Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS.">
+  <meta name="twitter:image" content="https://gr-link.liljackson.org/assets/images/og-image.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/images/app-icon.png">
@@ -45,13 +49,13 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "GR Link",
-    "operatingSystem": "iOS",
+    "operatingSystem": "iOS, watchOS, HarmonyOS",
     "applicationCategory": "PhotographyApplication",
-    "description": "A free, independent iOS companion app for Ricoh GR II through GR IV cameras, with remote control, live view, JPEG and DNG transfer, geotagging, recipes, and iCloud sync.",
-    "softwareVersion": "1.18.0",
-    "requirements": "Requires iOS 17.2 or later",
+    "description": "A free, independent companion app for Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS, with remote control, live view, JPEG and DNG transfer, GR collage frames, geotagging, recipes, and optional iCloud sync.",
+    "softwareVersion": "1.20.12",
+    "requirements": "Requires iOS 17.2 or later, or HarmonyOS NEXT",
     "url": "https://gr-link.liljackson.org/",
-    "image": "https://gr-link.liljackson.org/assets/images/app-icon.png",
+    "image": "https://gr-link.liljackson.org/assets/images/og-image.png",
     "installUrl": "https://apps.apple.com/us/app/gr-link/id6757835191",
     "downloadUrl": "https://apps.apple.com/us/app/gr-link/id6757835191",
     "offers": {
@@ -81,12 +85,12 @@
         <a href="/compatible-cameras/" class="nav-link text-neu-muted hover:text-neu-accent-dark font-medium">Compatibility</a>
         <a href="#recipes" class="nav-link text-neu-muted hover:text-neu-accent-dark font-medium" data-i18n="nav.recipes">Recipes</a>
         <a href="#download" class="nav-link text-neu-muted hover:text-neu-accent-dark font-medium" data-i18n="nav.download">Download</a>
-        <details class="language-menu"><summary aria-label="Choose language">English</summary><div class="language-options"><a href="/" lang="en" hreflang="en" aria-current="page">English</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a></div></details>
+        <details class="language-menu notranslate" translate="no"><summary aria-label="Choose language">English</summary><div class="language-options"><a href="/" lang="en" hreflang="en" aria-current="page">English</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a></div></details>
       </div>
 
       <!-- Mobile: Lang toggle + Hamburger -->
       <div class="flex md:hidden items-center gap-3">
-        <details class="language-menu"><summary aria-label="Choose language">English</summary><div class="language-options"><a href="/" lang="en" hreflang="en" aria-current="page">English</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a></div></details>
+        <details class="language-menu notranslate" translate="no"><summary aria-label="Choose language">English</summary><div class="language-options"><a href="/" lang="en" hreflang="en" aria-current="page">English</a><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a></div></details>
         <button id="menu-btn" class="w-12 h-12 flex items-center justify-center rounded-2xl neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent" aria-label="Toggle menu">
           <svg id="menu-icon" class="w-6 h-6 text-neu-fg" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
@@ -121,23 +125,25 @@
       <!-- Text -->
       <div class="flex-1 text-center md:text-left">
         <h1 class="font-display font-extrabold text-5xl md:text-7xl tracking-tight text-neu-fg leading-tight">
-          <span data-i18n="hero.title.1">Your GR Camera,</span><br><span class="text-neu-accent-dark" data-i18n="hero.title.2">Perfected.</span>
+          <span data-i18n="hero.title.1">Your GR,</span><br><span class="text-neu-accent-dark" data-i18n="hero.title.2">Connected.</span>
         </h1>
         <p class="mt-6 text-lg md:text-xl text-neu-muted max-w-lg mx-auto md:mx-0" data-i18n="hero.subtitle">
-          A free, independent iOS companion for Ricoh GR II, GR III, GR IIIx, and GR IV series cameras. Remote control, live view, photo transfer, recipes, and more — all from your iPhone.
+          A free, independent companion for Ricoh GR II, GR III, GR IIIx, and GR IV cameras — on iPhone, Apple Watch, and HarmonyOS. Remote control, live view, photo transfer, GR collage frames, and recipes.
         </p>
         <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
           <a href="https://apps.apple.com/us/app/gr-link/id6757835191" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-neu-accent text-white font-bold text-lg neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent-dark focus:ring-offset-2 focus:ring-offset-neu-bg">
             <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
             <span data-i18n="hero.cta.appstore">Download on the App Store</span>
           </a>
-          <a href="#features" class="inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-neu-bg text-neu-fg font-bold text-lg neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent focus:ring-offset-2 focus:ring-offset-neu-bg">
-            <span data-i18n="hero.cta.features">See Features</span>
+          <a href="#download" class="inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-neu-bg text-neu-fg font-bold text-lg neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent focus:ring-offset-2 focus:ring-offset-neu-bg">
+            <span>HarmonyOS &amp; Beta</span>
           </a>
         </div>
         <p class="mt-4 text-sm text-neu-muted">
-          <span data-i18n="hero.cta.china_note">Want early access to new features?</span>
-          <a href="https://testflight.apple.com/join/vruef1Bd" target="_blank" rel="noopener" class="text-neu-accent-dark hover:underline font-medium" data-i18n="hero.cta.testflight_link">Join the TestFlight beta →</a>
+          <span>Also available on</span>
+          <a href="https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink" target="_blank" rel="noopener" class="text-neu-accent-dark hover:underline font-medium">Huawei AppGallery</a>
+          <span>and</span>
+          <a href="https://testflight.apple.com/join/vruef1Bd" target="_blank" rel="noopener" class="text-neu-accent-dark hover:underline font-medium" data-i18n="hero.cta.testflight_link">TestFlight beta →</a>
         </p>
       </div>
 
@@ -145,10 +151,7 @@
       <div class="flex-1 flex justify-center">
         <div class="relative">
           <div class="hero-framed w-72 md:w-96 animate-float">
-            <picture>
-              <source type="image/webp" srcset="assets/images/hero/dashboard-en.webp">
-              <img src="assets/images/hero/dashboard-en.png" alt="GR Link dashboard on iPhone with a Ricoh GR connected" width="704" height="1434">
-            </picture>
+            <img src="/assets/images/hero/liveview-portrait-en.webp" alt="GR Link live view and remote camera controls on iPhone" width="704" height="1434">
           </div>
           <!-- Small decorative circle -->
           <div class="deco-circle w-20 h-20 neu-extruded-sm absolute -bottom-6 -left-6 opacity-50"></div>
@@ -162,51 +165,33 @@
     <div class="max-w-7xl mx-auto px-6">
       <div class="text-center mb-12 scroll-reveal">
         <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-neu-fg" data-i18n="screenshots.title">A Look Inside</h2>
-        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto" data-i18n="screenshots.subtitle">Seven screens, one app — from pairing your camera to keeping every photo private.</p>
+        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto" data-i18n="screenshots.subtitle">Explore camera connection, background transfer, remote shooting, collage frames, recipes, and geotagging.</p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+      <div class="screenshots-grid grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" data-srcset-en="assets/images/appstore/01_hero.webp" data-srcset-zh="assets/images/appstore-zh/01_hero.webp" srcset="assets/images/appstore/01_hero.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — your GR, connected to iPhone" data-src-en="assets/images/appstore/01_hero.png" data-src-zh="assets/images/appstore-zh/01_hero.png" src="assets/images/appstore/01_hero.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — your GR, connected to iPhone" src="/assets/images/appstore/01_hero.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" data-srcset-en="assets/images/appstore/02_transfer.webp" data-srcset-zh="assets/images/appstore-zh/02_transfer.webp" srcset="assets/images/appstore/02_transfer.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — background photo transfer with Dynamic Island progress" data-src-en="assets/images/appstore/02_transfer.png" data-src-zh="assets/images/appstore-zh/02_transfer.png" src="assets/images/appstore/02_transfer.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — background photo transfer with Dynamic Island progress" src="/assets/images/appstore/02_transfer.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" data-srcset-en="assets/images/appstore/03_viewfinder.webp" data-srcset-zh="assets/images/appstore-zh/03_viewfinder.webp" srcset="assets/images/appstore/03_viewfinder.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — landscape viewfinder with dial controls" data-src-en="assets/images/appstore/03_viewfinder.png" data-src-zh="assets/images/appstore-zh/03_viewfinder.png" src="assets/images/appstore/03_viewfinder.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — landscape viewfinder with dial controls" src="/assets/images/appstore/03_viewfinder.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" data-srcset-en="assets/images/appstore/04_sort.webp" data-srcset-zh="assets/images/appstore-zh/04_sort.webp" srcset="assets/images/appstore/04_sort.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — swipe to sort your photos" data-src-en="assets/images/appstore/04_sort.png" data-src-zh="assets/images/appstore-zh/04_sort.png" src="assets/images/appstore/04_sort.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — swipe to sort your photos" src="/assets/images/appstore/04_sort.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" data-srcset-en="assets/images/appstore/05_collage.webp" data-srcset-zh="assets/images/appstore-zh/05_collage.webp" srcset="assets/images/appstore/05_collage.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — collage with color picker" data-src-en="assets/images/appstore/05_collage.png" data-src-zh="assets/images/appstore-zh/05_collage.png" src="assets/images/appstore/05_collage.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — collage frames with color picker" src="/assets/images/appstore/05_collage.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" data-srcset-en="assets/images/appstore/06_recipes.webp" data-srcset-zh="assets/images/appstore-zh/06_recipes.webp" srcset="assets/images/appstore/06_recipes.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — film recipes" data-src-en="assets/images/appstore/06_recipes.png" data-src-zh="assets/images/appstore-zh/06_recipes.png" src="assets/images/appstore/06_recipes.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — film recipes" src="/assets/images/appstore/06_recipes.webp">
         </div>
         <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
-          <picture>
-            <source type="image/webp" data-srcset-en="assets/images/appstore/07_privacy.webp" data-srcset-zh="assets/images/appstore-zh/07_privacy.webp" srcset="assets/images/appstore/07_privacy.webp">
-            <img class="w-full h-auto block" loading="lazy" alt="GR Link — privacy-first direct connection" data-src-en="assets/images/appstore/07_privacy.png" data-src-zh="assets/images/appstore-zh/07_privacy.png" src="assets/images/appstore/07_privacy.png">
-          </picture>
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — privacy-first direct connection" src="/assets/images/appstore/07_privacy.webp">
+        </div>
+        <div class="scroll-reveal rounded-[28px] overflow-hidden neu-extruded-sm">
+          <img class="w-full h-auto block" loading="lazy" alt="GR Link — GPS sync and location history" src="/assets/images/appstore/08_location.webp">
         </div>
       </div>
 
@@ -223,55 +208,68 @@
     <div class="max-w-7xl mx-auto px-6">
       <div class="text-center mb-16 scroll-reveal">
         <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-neu-fg" data-i18n="features.title">Everything Your GR Needs</h2>
-        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto" data-i18n="features.subtitle">Powerful features designed specifically for Ricoh GR photographers.</p>
+        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto" data-i18n="features.subtitle">Purpose-built for Ricoh GR photographers — from discreet wrist shooting to camera-body collage frames.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
-        <!-- Feature 1: Remote Control -->
+        <!-- Feature 1: Remote Control & BLE Shutter -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
           <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
             <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
             </svg>
           </div>
-          <h3 class="font-display font-bold text-xl text-neu-fg mb-2" data-i18n="features.remote.title">Remote Control</h3>
-          <p class="text-neu-muted" data-i18n="features.remote.desc">Full WiFi LiveView with real-time shutter, aperture, ISO, and EV controls from your iPhone.</p>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2" data-i18n="features.remote.title">Live View &amp; BLE Shutter</h3>
+          <p class="text-neu-muted" data-i18n="features.remote.desc">Trigger instant BLE wireless shutter without Wi-Fi, or open full Live View with shutter, aperture, ISO, EV, and Touch AF controls.</p>
         </div>
 
-        <!-- Feature 2: Photo Gallery -->
+        <!-- Feature 2: Apple Watch Companion -->
+        <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
+          <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <rect x="6" y="6" width="12" height="12" rx="3" stroke-width="2"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 6V3h6v3M9 18v3h6v-3M12 9v3l2 1"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">Apple Watch Companion</h3>
+          <p class="text-neu-muted">Shoot discreetly from your wrist with BLE shutter, stealth countdown, Bulb &amp; interval timers, Live View with Touch AF, and Quick Review.</p>
+        </div>
+
+        <!-- Feature 3: Photo Gallery & Fast Transfer -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
           <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
             <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
             </svg>
           </div>
-          <h3 class="font-display font-bold text-xl text-neu-fg mb-2" data-i18n="features.gallery.title">Photo Gallery</h3>
-          <p class="text-neu-muted" data-i18n="features.gallery.desc">Browse, preview, and batch download photos directly from your camera to your iPhone.</p>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2" data-i18n="features.gallery.title">Photo Gallery &amp; Transfer</h3>
+          <p class="text-neu-muted" data-i18n="features.gallery.desc">Browse JPEG and DNG files, swipe to cull shots, and batch transfer in the background with Live Activity progress.</p>
         </div>
 
-        <!-- Feature 3: Recipes -->
+        <!-- Feature 4: GR Collage Frames -->
+        <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
+          <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
+            <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="16" rx="2" stroke-width="2"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15h18M8 18h4M15 18h1"/>
+            </svg>
+          </div>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2">GR Collage Frames</h3>
+          <p class="text-neu-muted">Pair your photos with 9 straight-on Ricoh GR camera bodies (GR II through GR IV Monochrome), automatic EXIF bands, and 4-level margins.</p>
+        </div>
+
+        <!-- Feature 5: Recipes -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
           <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
             <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
             </svg>
           </div>
-          <h3 class="font-display font-bold text-xl text-neu-fg mb-2" data-i18n="features.recipes.title">Recipes</h3>
-          <p class="text-neu-muted" data-i18n="features.recipes.desc">Import, store, and manage custom image recipes from your photos. Organize your GR looks with ease.</p>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2" data-i18n="features.recipes.title">Film Recipes</h3>
+          <p class="text-neu-muted" data-i18n="features.recipes.desc">Extract, organize, and share custom Image Control recipes from your photos or .grrecipe packs, with direct GR IV preset push.</p>
         </div>
 
-        <!-- Feature 4: BLE Shutter -->
-        <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
-          <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
-            <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-            </svg>
-          </div>
-          <h3 class="font-display font-bold text-xl text-neu-fg mb-2" data-i18n="features.ble.title">BLE Shutter</h3>
-          <p class="text-neu-muted" data-i18n="features.ble.desc">Snap photos wirelessly via Bluetooth Low Energy — no WiFi connection needed.</p>
-        </div>
-
-        <!-- Feature 5: Multi-Camera -->
+        <!-- Feature 6: Multi-Camera & Platforms -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 neu-extruded neu-card">
           <div class="w-16 h-16 rounded-2xl neu-inset-deep flex items-center justify-center mb-6">
             <svg class="w-8 h-8 text-neu-accent-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -279,8 +277,8 @@
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
             </svg>
           </div>
-          <h3 class="font-display font-bold text-xl text-neu-fg mb-2" data-i18n="features.multi.title">Multi-Camera</h3>
-          <p class="text-neu-muted" data-i18n="features.multi.desc">Manage multiple cameras across the GR II, GR III, GR IIIx, and GR IV families, with features adapted to each model.</p>
+          <h3 class="font-display font-bold text-xl text-neu-fg mb-2" data-i18n="features.multi.title">Multi-Camera &amp; HarmonyOS</h3>
+          <p class="text-neu-muted" data-i18n="features.multi.desc">Manage multiple GR II through GR IV bodies with per-model capabilities, GPS sync, optional iCloud sync, and native apps for iOS &amp; HarmonyOS.</p>
         </div>
       </div>
     </div>
@@ -325,14 +323,14 @@
 
   <!-- ==================== DOWNLOAD CTA ==================== -->
   <section id="download" class="py-20 md:py-32">
-    <div class="max-w-5xl mx-auto px-6">
+    <div class="max-w-6xl mx-auto px-6">
       <div class="scroll-reveal text-center mb-12">
         <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight text-neu-fg" data-i18n="download.title">Ready to Connect?</h2>
-        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto" data-i18n="download.subtitle">GR Link is on the App Store worldwide, including mainland China. Want new features first? Join the TestFlight beta.</p>
+        <p class="mt-4 text-neu-muted text-lg max-w-2xl mx-auto" data-i18n="download.subtitle">Available free on the Apple App Store (iPhone &amp; Apple Watch) and Huawei AppGallery for HarmonyOS. Want new features first? Join the TestFlight beta.</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-        <!-- Card 1: App Store (primary, for global users) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+        <!-- Card 1: App Store (iPhone & Apple Watch) -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 md:p-10 neu-extruded flex flex-col">
           <div class="flex items-center gap-3 mb-4">
             <div class="w-12 h-12 rounded-2xl neu-inset-deep flex items-center justify-center shrink-0">
@@ -340,16 +338,36 @@
             </div>
             <div>
               <h3 class="font-display font-bold text-xl text-neu-fg" data-i18n="download.appstore.title">App Store</h3>
-              <p class="text-sm text-neu-muted" data-i18n="download.appstore.audience">Recommended — global users</p>
+              <p class="text-sm text-neu-muted" data-i18n="download.appstore.audience">iPhone &amp; Apple Watch</p>
             </div>
           </div>
-          <p class="text-neu-muted mb-6 flex-grow" data-i18n="download.appstore.body">Available on the App Store worldwide, including mainland China. Auto-updates and standard App Store privacy.</p>
+          <p class="text-neu-muted mb-6 flex-grow" data-i18n="download.appstore.body">Available on the App Store worldwide, including mainland China. Includes the Apple Watch companion, automatic updates, and standard App Store privacy.</p>
           <a href="https://apps.apple.com/us/app/gr-link/id6757835191" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-neu-accent text-white font-bold neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent-dark focus:ring-offset-2 focus:ring-offset-neu-bg">
-            <span data-i18n="download.appstore.cta">Download on the App Store</span>
+            <span data-i18n="download.appstore.cta">Download on App Store</span>
           </a>
         </div>
 
-        <!-- Card 2: TestFlight (early-access beta) -->
+        <!-- Card 2: Huawei AppGallery (HarmonyOS) -->
+        <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 md:p-10 neu-extruded flex flex-col">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-12 h-12 rounded-2xl neu-inset-deep flex items-center justify-center shrink-0">
+              <svg class="w-7 h-7 text-neu-accent-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <rect x="5" y="2" width="14" height="20" rx="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 18h4"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-xl text-neu-fg">Huawei AppGallery</h3>
+              <p class="text-sm text-neu-muted">Native HarmonyOS NEXT app</p>
+            </div>
+          </div>
+          <p class="text-neu-muted mb-6 flex-grow">Built natively for HarmonyOS phones and foldables with BLE wake, Wi-Fi transfer, Live View, recipes, GPS tracks, and GR collage frames.</p>
+          <a href="https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-neu-bg text-neu-fg font-bold neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent focus:ring-offset-2 focus:ring-offset-neu-bg">
+            <span>Get on AppGallery</span>
+          </a>
+        </div>
+
+        <!-- Card 3: TestFlight (early-access beta) -->
         <div class="scroll-reveal rounded-[32px] bg-neu-bg p-8 md:p-10 neu-extruded flex flex-col">
           <div class="flex items-center gap-3 mb-4">
             <div class="w-12 h-12 rounded-2xl neu-inset-deep flex items-center justify-center shrink-0">
@@ -357,17 +375,17 @@
             </div>
             <div>
               <h3 class="font-display font-bold text-xl text-neu-fg" data-i18n="download.testflight.title">TestFlight Beta</h3>
-              <p class="text-sm text-neu-muted" data-i18n="download.testflight.audience">Early access — try new features first</p>
+              <p class="text-sm text-neu-muted" data-i18n="download.testflight.audience">Early access — iOS &amp; watchOS</p>
             </div>
           </div>
-          <p class="text-neu-muted mb-6 flex-grow" data-i18n="download.testflight.body">Get upcoming features before they reach the App Store. Beta builds are installed through Apple's TestFlight and may be less stable than the release version.</p>
+          <p class="text-neu-muted mb-6 flex-grow" data-i18n="download.testflight.body">Try upcoming iPhone and Apple Watch features before they reach the App Store. Beta builds are installed via Apple TestFlight.</p>
           <a href="https://testflight.apple.com/join/vruef1Bd" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-neu-bg text-neu-fg font-bold neu-extruded neu-btn focus:outline-none focus:ring-2 focus:ring-neu-accent focus:ring-offset-2 focus:ring-offset-neu-bg">
             <span data-i18n="download.testflight.cta">Join TestFlight Beta</span>
           </a>
         </div>
       </div>
 
-      <p class="mt-8 text-center text-sm text-neu-muted" data-i18n="download.hint">Requires iOS 17.2 or later. Free.</p>
+      <p class="mt-8 text-center text-sm text-neu-muted" data-i18n="download.hint">Requires iOS 17.2 or later (Apple Watch companion included), or HarmonyOS NEXT. Free.</p>
     </div>
   </section>
 

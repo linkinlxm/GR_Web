@@ -1,0 +1,74 @@
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-weight: 600;
+  src: url(../../assets/fonts/plus-jakarta-600.ttf);
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-weight: 800;
+  src: url(../../assets/fonts/plus-jakarta-800.ttf);
+}
+
+html, body {
+  margin: 0;
+  width: 1200px;
+  height: 630px;
+  overflow: hidden;
+}
+
+body {
+  background: #E0E5EC;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color: #3D4852;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.copy {
+  padding-left: 88px;
+  width: 650px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-weight: 800;
+  font-size: 34px;
+}
+
+.brand img {
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  box-shadow: 6px 6px 14px #b8bec7, -6px -6px 14px #ffffff;
+}
+
+h1 {
+  margin: 38px 0 0;
+  font-weight: 800;
+  font-size: 76px;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+h1 span {
+  color: #3D8B56;
+}
+
+p {
+  margin: 26px 0 0;
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 1.35;
+  color: #526071;
+}
+
+.phone {
+  position: absolute;
+  right: 88px;
+  top: 48px;
+  width: 340px;
+}
