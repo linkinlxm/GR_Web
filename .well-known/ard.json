@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "site": {
+    "name": "GR Link",
+    "url": "https://gr-link.liljackson.org/",
+    "description": "Free, independent companion app for Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS NEXT.",
+    "contact": "mailto:support@liljackson.org",
+    "contentSignals": {
+      "aiTrain": false,
+      "search": true,
+      "aiInput": true
+    }
+  },
+  "discovery": {
+    "llmsTxt": "https://gr-link.liljackson.org/llms.txt",
+    "llmsFullTxt": "https://gr-link.liljackson.org/llms-full.txt",
+    "apiCatalog": "https://gr-link.liljackson.org/.well-known/api-catalog",
+    "agentSkillsIndex": "https://gr-link.liljackson.org/.well-known/agent-skills/index.json",
+    "agentCard": "https://gr-link.liljackson.org/.well-known/agent-card.json",
+    "sitemap": "https://gr-link.liljackson.org/sitemap.xml",
+    "canonicalProductData": "https://gr-link.liljackson.org/data/product.json"
+  },
+  "markdownMirrors": [
+    {
+      "html": "https://gr-link.liljackson.org/",
+      "markdown": "https://gr-link.liljackson.org/index.md",
+      "lang": "en"
+    },
+    {
+      "html": "https://gr-link.liljackson.org/zh/",
+      "markdown": "https://gr-link.liljackson.org/zh/index.md",
+      "lang": "zh-Hans"
+    },
+    {
+      "html": "https://gr-link.liljackson.org/ja/",
+      "markdown": "https://gr-link.liljackson.org/ja/index.md",
+      "lang": "ja"
+    },
+    {
+      "html": "https://gr-link.liljackson.org/ko/",
+      "markdown": "https://gr-link.liljackson.org/ko/index.md",
+      "lang": "ko"
+    },
+    {
+      "html": "https://gr-link.liljackson.org/compatible-cameras/",
+      "markdown": "https://gr-link.liljackson.org/compatible-cameras/index.md",
+      "lang": "en"
+    },
+    {
+      "html": "https://gr-link.liljackson.org/guide/",
+      "markdown": "https://gr-link.liljackson.org/guide/index.md",
+      "lang": "en"
+    },
+    {
+      "html": "https://gr-link.liljackson.org/harmonyos/privacy-zh.html",
+      "markdown": "https://gr-link.liljackson.org/harmonyos/index.md",
+      "lang": "en"
+    },
+    {
+      "html": "https://gr-link.liljackson.org/support.html",
+      "markdown": "https://gr-link.liljackson.org/support.md",
+      "lang": "en"
+    },
+    {
+      "html": "https://gr-link.liljackson.org/privacy.html",
+      "markdown": "https://gr-link.liljackson.org/privacy.md",
+      "lang": "en"
+    }
+  ],
+  "webmcp": {
+    "enabled": true,
+    "script": "https://gr-link.liljackson.org/assets/js/webmcp.js",
+    "tools": [
+      "get_gr_link_overview",
+      "check_camera_compatibility",
+      "get_support_links"
+    ]
+  }
+}

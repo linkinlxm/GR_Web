@@ -1,6 +1,6 @@
 # Cameras supported by GR Link
 
-Last verified: August 10, 2026. GR Link requires iOS 17.2 or later.
+Last verified: December 19, 2026. GR Link requires iOS 17.2 or later (Apple Watch companion included) or HarmonyOS NEXT.
 
 GR Link supports the Ricoh GR II, GR III, GR III HDF, GR IIIx, GR IIIx HDF, GR IV, GR IV HDF, and GR IV Monochrome. It adapts its interface to the features exposed by each camera and firmware version.
 

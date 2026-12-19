@@ -39,11 +39,17 @@ Camera communication happens directly between the iPhone and camera. GR Link ope
 ## Official resources
 
 - [GR Link website](https://gr-link.liljackson.org/)
-- [Download on the App Store](https://apps.apple.com/us/app/gr-link/id6757835191)
-- [Supported cameras](https://gr-link.liljackson.org/compatible-cameras/)
-- [Support](https://gr-link.liljackson.org/support.html)
-- [Privacy policy](https://gr-link.liljackson.org/privacy.html)
+- [Download on the App Store (iOS & Apple Watch)](https://apps.apple.com/us/app/gr-link/id6757835191)
+- [Download on Huawei AppGallery (HarmonyOS NEXT)](https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink)
+- [HarmonyOS NEXT overview](https://gr-link.liljackson.org/harmonyos/index.md)
+- [User guide (pairing & workflows)](https://gr-link.liljackson.org/guide/index.md)
+- [Supported cameras](https://gr-link.liljackson.org/compatible-cameras/index.md)
+- [Support](https://gr-link.liljackson.org/support.md)
+- [Privacy policy (Markdown)](https://gr-link.liljackson.org/privacy.md)
+- [LLM discovery index](https://gr-link.liljackson.org/llms.txt)
 - [Full machine-readable overview](https://gr-link.liljackson.org/llms-full.txt)
+- [API Catalog (RFC 9727)](https://gr-link.liljackson.org/.well-known/api-catalog)
+- [Agent Skills Index](https://gr-link.liljackson.org/.well-known/agent-skills/index.json)
 
 ## Independence statement
 

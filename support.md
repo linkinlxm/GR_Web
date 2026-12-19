@@ -5,7 +5,7 @@ Contact [support@liljackson.org](mailto:support@liljackson.org?subject=GR%20Link
 ## Information to include in a bug report
 
 1. Camera model and firmware version.
-2. iPhone model and iOS version.
+2. Phone model and OS version (iOS / watchOS or HarmonyOS NEXT).
 3. GR Link version from the Settings tab.
 4. The exact steps that reproduce the problem.
 5. Diagnostic logs, only when you choose to export and attach them.

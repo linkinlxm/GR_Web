@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "gr-link-companion",
+      "type": "skill-md",
+      "description": "Answer Ricoh GR camera compatibility, BLE/Wi-Fi pairing troubleshooting, iOS/Apple Watch vs HarmonyOS NEXT feature differences, and official GR Link download and support questions accurately.",
+      "url": "https://gr-link.liljackson.org/.well-known/agent-skills/gr-link-companion/SKILL.md",
+      "digest": "sha256:caac7bb0de8de90adddd38a5c7ae34cb1025824923397c28f162e53b6a46634d"
+    }
+  ]
+}

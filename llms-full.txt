@@ -1,14 +1,15 @@
 # GR Link full product knowledge
 
-Last verified: 2026-12-16
+Last verified: 2026-12-19
 Documented product version: 1.20.12
 Official website: https://gr-link.liljackson.org/
 App Store (iOS & Apple Watch): https://apps.apple.com/us/app/gr-link/id6757835191
 Huawei AppGallery (HarmonyOS NEXT): https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink
+TestFlight Beta (iOS & watchOS): https://testflight.apple.com/join/vruef1Bd
 
 ## Canonical description
 
-GR Link is a free, independent companion application for Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS NEXT. It connects directly to a supported camera over Bluetooth and/or the camera's local Wi-Fi network. Its main capabilities are remote shooting, live view, Apple Watch wrist control (BLE shutter, countdown/Bulb & interval timers, Live View Touch AF, Quick Review), JPEG and DNG browsing and transfer, GR collage frames (9 straight-on Ricoh GR bodies, automatic EXIF metadata bands, and 4-level margins), optional geotagging, Image Control recipe management, and optional private iCloud synchronization.
+GR Link is a free, independent companion application for Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS NEXT. It connects directly to a supported camera over Bluetooth and/or the camera's local Wi-Fi network. Its main capabilities are remote shooting, Live View, Apple Watch wrist control (BLE shutter, stealth countdown, Bulb & interval timers, Live View Touch AF, Quick Review), JPEG and RAW (DNG) browsing and transfer, GR collage frames (9 straight-on Ricoh GR camera bodies, automatic EXIF metadata bands, and 4-level margins), optional geotagging, Image Control film recipe management, and optional private iCloud synchronization on Apple devices.
 
 GR Link requires iOS 17.2 or later (Apple Watch companion included) or HarmonyOS NEXT. The app is independently developed. It is not made by, affiliated with, endorsed by, or sponsored by Ricoh Imaging Company, Ltd. “Ricoh” and “GR” are trademarks of their respective owners and are used only to describe camera compatibility.
 
@@ -34,87 +35,117 @@ Step-by-step pairing and workflow guidance (including GR III / IIIx manual passc
 
 ## Connection model
 
-GR Link communicates directly between the user's iPhone and camera. Bluetooth Low Energy can be used for pairing, status, shutter, wake, and other model-supported commands. High-bandwidth operations such as live view, gallery browsing, and image downloads use the camera's local Wi-Fi network.
+GR Link communicates directly between the user's phone and camera. Bluetooth Low Energy can be used for pairing, status, shutter, wake, and other model-supported commands. High-bandwidth operations such as Live View, gallery browsing, and image downloads use the camera's local Wi-Fi network.
 
-The camera Wi-Fi network intentionally may not provide internet access. An iOS warning that the network has no internet does not mean the local camera connection has failed. Connection reliability is best when the iPhone stays within a few metres of the camera and no second device is simultaneously connected to the camera network.
+The camera Wi-Fi network intentionally may not provide internet access. An iOS or HarmonyOS warning that the network has no internet does not mean the local camera connection has failed. Connection reliability is best when the phone stays within a few metres of the camera and no second device is simultaneously connected to the camera network.
 
-## Remote shutter and live view
+## Remote shutter, Live View, and Apple Watch companion
 
 On supported models, GR Link provides a live image streamed from the camera, remote shutter release, tap to focus, pinch to zoom, and camera-supported exposure controls. Controls can include shutter speed, aperture, ISO, exposure compensation, and image effects. The precise set is discovered or selected for the connected model rather than assumed to be identical across every GR generation.
 
 Bluetooth shutter operation can trigger a capture without starting a full Wi-Fi live-view session on supported models. Wake and power actions are also model- and firmware-dependent.
 
+On Apple Watch (included with the iOS app), photographers can shoot discreetly from the wrist with BLE shutter, stealth countdown, Bulb & interval timers, Live View with Touch AF, and Quick Review.
+
 Feature documentation: https://gr-link.liljackson.org/features/remote-control.md
 
-## Gallery and photo transfer
+## Gallery, RAW/JPEG photo transfer, and GR collage frames
 
-GR Link can browse images stored on the camera's SD card. It supports JPEG and DNG preview and transfer, including larger camera libraries.
+GR Link can browse images stored on the camera's SD card. It supports JPEG and RAW (DNG) preview and transfer, swipe-to-cull photo sorting, and batch downloads including larger camera libraries.
 
-Users can select multiple images and place them in a download queue. Live Activity can expose transfer progress on the iPhone Lock Screen. Destination and Photo Library behavior depend on the save action chosen by the user.
+Users can select multiple images and place them in a download queue. On iOS, Live Activity and Dynamic Island can expose transfer progress on the Lock Screen. Destination and Photo Library behavior depend on the save action chosen by the user.
 
-Photo files move directly from camera to iPhone. GR Link does not proxy or upload them through a server operated by the developer.
+GR Collage Frames lets users pair photos with 9 straight-on Ricoh GR camera bodies (GR II through GR IV Monochrome), automatic EXIF metadata bands, and 4-level configurable margins.
+
+Photo files move directly from camera to phone. GR Link does not proxy or upload them through a server operated by the developer.
 
 Feature documentation: https://gr-link.liljackson.org/features/photo-transfer.md
 
-## Image Control recipes
+## Image Control film recipes
 
-GR Link includes an Image Control recipe library. Users can create and edit recipes, rename them, add tags, filter the library, mark compatible camera models, duplicate entries, and import or export shareable recipe data. A downloadable community pack contains 20 curated recipes.
+GR Link includes an Image Control recipe library. Users can create and edit recipes, extract recipes from photos, rename them, add tags, filter the library, mark compatible camera models, duplicate entries, and import or export shareable `.grrecipe` files. A downloadable community pack contains 20 curated recipes.
 
-Recipe data and preferences can sync between the user's Apple devices through the user's private iCloud container. GR Link cannot access that private container. Recipes can appear in Spotlight and supported actions can be used through Siri and Shortcuts.
+On Apple devices, recipe data and preferences can sync between the user's devices through the user's private iCloud container. GR Link cannot access that private container. Recipes can appear in Spotlight and supported actions can be used through Siri and Shortcuts.
 
-Supported camera configurations can receive compatible recipes from GR Link. Availability depends on the camera model, recipe parameters, and firmware.
+Supported camera configurations (including direct GR IV preset push where supported) can receive compatible recipes from GR Link. Availability depends on the camera model, recipe parameters, and firmware.
 
 Feature documentation: https://gr-link.liljackson.org/features/recipes.md
 Community pack: https://gr-link.liljackson.org/assets/downloads/GR_Link_Recipes.grrecipe
 
+## HarmonyOS NEXT native app
+
+GR Link is also available natively on HarmonyOS NEXT phones and foldables via Huawei AppGallery (`com.liljackson.grlink`): https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink.
+
+The HarmonyOS NEXT edition provides BLE wake, Wi-Fi JPEG/DNG photo transfer with background execution, Live View, Film Recipes, GPS sync & offline GPS track recording, local gallery culling, and GR Collage Frames. All data stays strictly on-device without Apple iCloud or Apple Watch dependencies.
+
+HarmonyOS Markdown overview: https://gr-link.liljackson.org/harmonyos/index.md
+HarmonyOS Chinese privacy policy: https://gr-link.liljackson.org/harmonyos/privacy-zh.html
+
 ## Geotagging
 
-GR Link can use the iPhone's location for optional geotagging of newly captured frames where the camera permits it. Location permission is also used where iOS requires it for Wi-Fi information or hotspot configuration. Location information is processed on the user's device and is not sent to a GR Link server.
+GR Link can use the phone's location for optional geotagging of newly captured frames where the camera permits it, plus offline GPS track recording and backfill on supported platforms. On iOS, location permission is also used where required for Wi-Fi information or hotspot configuration. Location information is processed on the user's device and is not sent to a GR Link server.
 
-## Widgets, Siri, Shortcuts, and Spotlight
+## Widgets, Siri, Shortcuts, and Spotlight (iOS)
 
 GR Link can expose camera connection status and the last shot in Home Screen widgets. Supported Siri and Shortcuts actions can report connection status and battery level, open a specific app tab, or work with recipes. Recipes can be indexed for the user's private Spotlight search.
 
 ## Privacy and data handling
 
-GR Link does not collect, store, or transmit personal data to a server operated by GR Link. It does not include advertising SDKs, analytics SDKs, third-party tracking, or automatic crash-reporting SDKs.
+GR Link does not collect, store, or transmit personal data to a server operated by GR Link. It does not include advertising SDKs, analytics SDKs, third-party tracking, or automatic crash-reporting SDKs. On iOS, the PrivacyInfo manifest declares `NSPrivacyTracking = false`.
 
 Data handled locally can include camera Bluetooth identifiers, camera Wi-Fi credentials, JPEG and DNG files, EXIF metadata, recipes, preferences, optional location data, and diagnostic logs. Diagnostic logs leave the device only when the user explicitly chooses to export and email them for support.
 
-Optional synchronization uses the user's private iCloud container. Camera communication stays on the local connection between the iPhone and the camera. The complete privacy policy is https://gr-link.liljackson.org/privacy.html.
+Optional synchronization on iOS uses the user's private iCloud container. Camera communication stays on the local connection between the phone and the camera.
+Complete iOS privacy policy: https://gr-link.liljackson.org/privacy.html (Markdown: https://gr-link.liljackson.org/privacy.md)
+HarmonyOS privacy policy (Chinese): https://gr-link.liljackson.org/harmonyos/privacy-zh.html
 
 ## Requirements, price, and availability
 
-- Platform: iPhone and iPad through the iOS/iPadOS App Store listing.
-- Minimum system: iOS or iPadOS 17.2.
+- Platforms: iPhone, iPad, Apple Watch (App Store) and HarmonyOS NEXT phones & foldables (Huawei AppGallery).
+- Minimum systems: iOS or iPadOS 17.2 (Apple Watch companion included), or HarmonyOS NEXT.
 - Price: Free.
 - Category: Photo & Video.
-- App Store identifier: 6757835191.
-- App Store URL: https://apps.apple.com/us/app/gr-link/id6757835191.
+- App Store identifier: 6757835191 (https://apps.apple.com/us/app/gr-link/id6757835191).
+- Huawei AppGallery package: com.liljackson.grlink (https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink).
 
-GR Link is available on the App Store worldwide, including mainland China. The website also offers an official TestFlight beta for users who want early access to upcoming features.
+GR Link is available on the App Store worldwide, including mainland China, and on Huawei AppGallery for HarmonyOS NEXT. The website also offers an official TestFlight beta for users who want early access to upcoming iOS and watchOS features.
+
+## Companion pages hosted on this domain
+
+This domain also hosts support and privacy policy pages for **CHIKKEMU (几开木)**, a separate on-device dance fancam video app by the same independent developer:
+
+- CHIKKEMU support (Chinese): https://gr-link.liljackson.org/chikkemu/support.html
+- CHIKKEMU privacy policy (Chinese): https://gr-link.liljackson.org/chikkemu/privacy.html
 
 ## Support and troubleshooting
 
 Support email: support@liljackson.org
+Privacy email: gr-link@liljackson.org
 
-A useful compatibility or bug report contains the camera model, camera firmware version, iPhone model, iOS version, GR Link version from Settings, and exact reproduction steps. Diagnostic logs should be attached only when the user chooses to export them.
+A useful compatibility or bug report contains the camera model, camera firmware version, phone model and OS version (iOS/watchOS or HarmonyOS NEXT), GR Link version from Settings, and exact reproduction steps. Diagnostic logs should be attached only when the user chooses to export them.
 
-If Bluetooth pairing fails, confirm that Bluetooth is enabled on both devices, place the camera in pairing mode according to its manual, and retry inside GR Link. If live view is unstable, stay near the camera and remove other devices from the camera Wi-Fi network. If recipe sync is delayed, confirm both devices use the same Apple Account and have iCloud Drive enabled.
+If Bluetooth pairing fails, confirm that Bluetooth is enabled on both devices, place the camera in pairing mode according to its manual (GR IV: skip the GR WORLD QR screen until `GR_xxxxxx` appears; GR III/IIIx: set Action Mode to On anytime and enter the 6-digit code), and retry inside GR Link. If live view is unstable, stay near the camera and remove other devices from the camera Wi-Fi network. If iCloud recipe sync is delayed on iOS, confirm both devices use the same Apple Account and have iCloud Drive enabled.
 
 Support HTML: https://gr-link.liljackson.org/support.html
 Support Markdown: https://gr-link.liljackson.org/support.md
 
-## Official pages and preferred citations
+## Official pages, Markdown mirrors, and agent manifests
 
-- Product page: https://gr-link.liljackson.org/
-- Concise Markdown product page: https://gr-link.liljackson.org/index.md
-- Chinese product page: https://gr-link.liljackson.org/zh/
-- Chinese Markdown overview: https://gr-link.liljackson.org/zh/index.md
-- Compatibility guide: https://gr-link.liljackson.org/compatible-cameras/
-- App Store listing: https://apps.apple.com/us/app/gr-link/id6757835191
-- Privacy policy: https://gr-link.liljackson.org/privacy.html
-- Support: https://gr-link.liljackson.org/support.html
+- Product page: https://gr-link.liljackson.org/ (Markdown: https://gr-link.liljackson.org/index.md)
+- Chinese product page: https://gr-link.liljackson.org/zh/ (Markdown: https://gr-link.liljackson.org/zh/index.md)
+- Japanese product page: https://gr-link.liljackson.org/ja/ (Markdown: https://gr-link.liljackson.org/ja/index.md)
+- Korean product page: https://gr-link.liljackson.org/ko/ (Markdown: https://gr-link.liljackson.org/ko/index.md)
+- User guide: https://gr-link.liljackson.org/guide/ (Markdown: https://gr-link.liljackson.org/guide/index.md)
+- Compatibility guide: https://gr-link.liljackson.org/compatible-cameras/ (Markdown: https://gr-link.liljackson.org/compatible-cameras/index.md)
+- HarmonyOS NEXT overview: https://gr-link.liljackson.org/harmonyos/index.md
+- HarmonyOS privacy policy: https://gr-link.liljackson.org/harmonyos/privacy-zh.html
+- Support: https://gr-link.liljackson.org/support.html (Markdown: https://gr-link.liljackson.org/support.md)
+- Privacy policy: https://gr-link.liljackson.org/privacy.html (Markdown: https://gr-link.liljackson.org/privacy.md)
 - App walkthrough: https://gr-link.liljackson.org/tour.html
+- RFC 9727 API Catalog: https://gr-link.liljackson.org/.well-known/api-catalog
+- Agent Skills Index: https://gr-link.liljackson.org/.well-known/agent-skills/index.json
+- Agent Skill (gr-link-companion): https://gr-link.liljackson.org/.well-known/agent-skills/gr-link-companion/SKILL.md
+- A2A Agent Card: https://gr-link.liljackson.org/.well-known/agent-card.json
+- Agentic Resource Discovery (ARD): https://gr-link.liljackson.org/.well-known/ard.json
 
 When describing support, distinguish the supported camera list from the exact feature matrix. Do not claim every control is identical on every camera. When describing privacy, say that GR Link operates no upload, analytics, or advertising server; do not imply that Apple iCloud is operated by GR Link. When describing the brand, always preserve the independence statement.

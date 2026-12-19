@@ -14,6 +14,15 @@ const requiredFiles = [
   'robots.txt',
   'sitemap.xml',
   'support.md',
+  'privacy.md',
+  'harmonyos/index.md',
+  '.nojekyll',
+  '.well-known/api-catalog',
+  '.well-known/agent-skills/index.json',
+  '.well-known/agent-skills/gr-link-companion/SKILL.md',
+  '.well-known/agent-card.json',
+  '.well-known/ard.json',
+  'assets/js/webmcp.js',
   'compatible-cameras/index.html',
   'compatible-cameras/index.md',
   'guide/index.html',
@@ -118,8 +127,15 @@ for (const [lang, prefix] of localeRoutes) {
       const data = JSON.parse(match[1]);
       const hash = createHash('sha256').update(match[1]).digest('base64');
       if (!html.includes(`'sha256-${hash}'`)) errors.push(`${file}: JSON-LD CSP hash mismatch`);
-      if (data.softwareVersion !== product.currentDocumentedVersion) errors.push(`${file}: software version differs from canonical product data`);
-      if (data.url !== `https://gr-link.liljackson.org/${prefix}`) errors.push(`${file}: JSON-LD URL differs from canonical`);
+      const appNode = Array.isArray(data['@graph'])
+        ? data['@graph'].find((item) => item && item['@type'] === 'SoftwareApplication')
+        : data;
+      if (!appNode || appNode.softwareVersion !== product.currentDocumentedVersion) {
+        errors.push(`${file}: software version differs from canonical product data`);
+      }
+      if (!appNode || appNode.url !== `https://gr-link.liljackson.org/${prefix}`) {
+        errors.push(`${file}: JSON-LD URL differs from canonical`);
+      }
     }
     if (!html.includes('class="language-menu notranslate" translate="no"')) {
       errors.push(`${file}: language names may be translated`);

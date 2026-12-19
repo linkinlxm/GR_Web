@@ -1,0 +1,56 @@
+{
+  "name": "GR Link Documentation & Compatibility",
+  "description": "Read-only product knowledge, Ricoh GR II through GR IV camera compatibility matrix, BLE/Wi-Fi pairing guide, and official iOS/Apple Watch/HarmonyOS download discovery for the independent GR Link companion app.",
+  "url": "https://gr-link.liljackson.org/",
+  "version": "1.20.12",
+  "documentationUrl": "https://gr-link.liljackson.org/llms.txt",
+  "provider": {
+    "organization": "GR Link (Independent Developer — liljackson)",
+    "url": "https://gr-link.liljackson.org/"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "authentication": {
+    "schemes": ["none"]
+  },
+  "defaultInputModes": ["text/plain", "text/markdown"],
+  "defaultOutputModes": ["text/markdown", "application/json"],
+  "skills": [
+    {
+      "id": "camera-compatibility",
+      "name": "Ricoh GR Camera Compatibility",
+      "description": "Look up supported Ricoh GR models (GR II, GR III/HDF, GR IIIx/HDF, GR IV/HDF, GR IV Monochrome) and per-generation connection, transfer, Live View, and recipe support.",
+      "tags": ["ricoh-gr", "compatibility", "cameras"],
+      "examples": [
+        "Does GR Link support Ricoh GR IV Monochrome?",
+        "How does GR II connect compared to GR IIIx and GR IV?"
+      ],
+      "documentationUrl": "https://gr-link.liljackson.org/compatible-cameras/index.md"
+    },
+    {
+      "id": "pairing-troubleshooting",
+      "name": "BLE & Wi-Fi Pairing Troubleshooting",
+      "description": "Provide step-by-step Bluetooth and local Wi-Fi pairing paths (GR IV QR-skip confirm-only vs GR III/IIIx manual 6-digit code vs GR II direct Wi-Fi) and connection troubleshooting.",
+      "tags": ["pairing", "bluetooth", "wifi", "troubleshooting"],
+      "examples": [
+        "My Ricoh GR IV won't show up during Bluetooth pairing in GR Link.",
+        "Why does iOS say the camera Wi-Fi has no internet?"
+      ],
+      "documentationUrl": "https://gr-link.liljackson.org/guide/index.md"
+    },
+    {
+      "id": "platform-downloads-and-privacy",
+      "name": "Platform Downloads, Features & Privacy",
+      "description": "Compare iOS/Apple Watch vs HarmonyOS NEXT features, zero-server local-only privacy architecture, and official App Store, Huawei AppGallery, and TestFlight links.",
+      "tags": ["ios", "watchos", "harmonyos", "privacy", "downloads"],
+      "examples": [
+        "Where do I download GR Link for HarmonyOS NEXT or iPhone?",
+        "Does GR Link upload my photos or include tracking SDKs?"
+      ],
+      "documentationUrl": "https://gr-link.liljackson.org/llms-full.txt"
+    }
+  ]
+}

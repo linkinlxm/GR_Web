@@ -7,7 +7,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/" />
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gr-link.liljackson.org/zh/</loc>
@@ -16,7 +16,25 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/" />
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gr-link.liljackson.org/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gr-link.liljackson.org/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gr-link.liljackson.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/" />
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gr-link.liljackson.org/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gr-link.liljackson.org/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gr-link.liljackson.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/" />
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gr-link.liljackson.org/compatible-cameras/</loc>
@@ -25,7 +43,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/compatible-cameras/" />
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gr-link.liljackson.org/zh/compatible-cameras/</loc>
@@ -34,55 +52,25 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/compatible-cameras/" />
-    <lastmod>2026-10-09</lastmod>
-  </url>
-  <url>
-    <loc>https://gr-link.liljackson.org/support.html</loc>
-    <lastmod>2026-10-09</lastmod>
-  </url>
-  <url>
-    <loc>https://gr-link.liljackson.org/privacy.html</loc>
-    <lastmod>2026-04-26</lastmod>
-  </url>
-  <url>
-    <loc>https://gr-link.liljackson.org/tour.html</loc>
-    <lastmod>2026-05-19</lastmod>
-  </url>
-  <url>
-    <loc>https://gr-link.liljackson.org/ja/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gr-link.liljackson.org/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gr-link.liljackson.org/zh/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/" />
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gr-link.liljackson.org/ja/compatible-cameras/</loc>
-    <lastmod>2026-10-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gr-link.liljackson.org/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gr-link.liljackson.org/zh/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/compatible-cameras/" />
-  </url>
-  <url>
-    <loc>https://gr-link.liljackson.org/ko/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://gr-link.liljackson.org/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gr-link.liljackson.org/zh/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/" />
-    <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/" />
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gr-link.liljackson.org/ko/compatible-cameras/</loc>
-    <lastmod>2026-10-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gr-link.liljackson.org/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://gr-link.liljackson.org/zh/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/compatible-cameras/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/compatible-cameras/" />
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gr-link.liljackson.org/guide/</loc>
@@ -91,7 +79,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/guide/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/guide/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/guide/" />
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gr-link.liljackson.org/zh/guide/</loc>
@@ -100,7 +88,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/guide/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/guide/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/guide/" />
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gr-link.liljackson.org/ja/guide/</loc>
@@ -109,7 +97,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/guide/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/guide/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/guide/" />
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gr-link.liljackson.org/ko/guide/</loc>
@@ -118,6 +106,30 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://gr-link.liljackson.org/ja/guide/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://gr-link.liljackson.org/ko/guide/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/guide/" />
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gr-link.liljackson.org/support.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gr-link.liljackson.org/privacy.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gr-link.liljackson.org/tour.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gr-link.liljackson.org/harmonyos/privacy-zh.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gr-link.liljackson.org/chikkemu/support.html</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://gr-link.liljackson.org/chikkemu/privacy.html</loc>
+    <lastmod>2026-08-14</lastmod>
   </url>
 </urlset>

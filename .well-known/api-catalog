@@ -1,0 +1,62 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://gr-link.liljackson.org/",
+      "describedby": [
+        {
+          "href": "https://gr-link.liljackson.org/llms.txt",
+          "type": "text/markdown",
+          "title": "GR Link LLM Discovery Index"
+        },
+        {
+          "href": "https://gr-link.liljackson.org/llms-full.txt",
+          "type": "text/markdown",
+          "title": "GR Link Full Product Knowledge"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://gr-link.liljackson.org/support.html",
+          "type": "text/html",
+          "title": "GR Link Support and Troubleshooting"
+        },
+        {
+          "href": "https://gr-link.liljackson.org/guide/",
+          "type": "text/html",
+          "title": "GR Link User Guide"
+        },
+        {
+          "href": "https://gr-link.liljackson.org/compatible-cameras/",
+          "type": "text/html",
+          "title": "Supported Ricoh GR Cameras"
+        }
+      ],
+      "alternate": [
+        {
+          "href": "https://gr-link.liljackson.org/index.md",
+          "type": "text/markdown",
+          "title": "GR Link Overview (Markdown)"
+        }
+      ],
+      "item": [
+        {
+          "href": "https://gr-link.liljackson.org/sitemap.xml",
+          "type": "application/xml",
+          "title": "GR Link Sitemap"
+        },
+        {
+          "href": "https://gr-link.liljackson.org/data/product.json",
+          "type": "application/json",
+          "title": "GR Link Canonical Product Facts"
+        }
+      ],
+      "https://agentskills.io/rel/index": [
+        {
+          "href": "https://gr-link.liljackson.org/.well-known/agent-skills/index.json",
+          "type": "application/json",
+          "title": "GR Link Agent Skills Index"
+        }
+      ]
+    }
+  ]
+}

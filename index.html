@@ -4,7 +4,7 @@
   <meta name="google" content="notranslate">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-K5At/JYkukbX1Si+I5opB7UUoQGaSCA6E0WzkG1mGtY='; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-qOW6kcvOtCPk+TgmwsJxT8P8Dplr+hG3/7zKD3in6+M='; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>GR Link — Free Ricoh GR Companion App for iPhone, Apple Watch &amp; HarmonyOS</title>
   <meta name="description" content="GR Link is a free, independent companion for Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS — with remote control, live view, JPEG/DNG transfer, GR collage frames, recipes, and optional iCloud sync.">
@@ -15,6 +15,8 @@
   <link rel="alternate" hreflang="x-default" href="https://gr-link.liljackson.org/">
   <link rel="canonical" href="https://gr-link.liljackson.org/">
   <link rel="alternate" type="text/markdown" href="https://gr-link.liljackson.org/index.md">
+  <link rel="describedby" type="text/markdown" href="/llms.txt">
+  <link rel="api-catalog" href="/.well-known/api-catalog">
 
   <!-- Open Graph -->
   <meta property="og:title" content="GR Link — Free Ricoh GR Companion App">
@@ -47,22 +49,108 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "GR Link",
-    "operatingSystem": "iOS, watchOS, HarmonyOS",
-    "applicationCategory": "PhotographyApplication",
-    "description": "A free, independent companion app for Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS, with remote control, live view, JPEG and DNG transfer, GR collage frames, geotagging, recipes, and optional iCloud sync.",
-    "softwareVersion": "1.20.12",
-    "requirements": "Requires iOS 17.2 or later, or HarmonyOS NEXT",
-    "url": "https://gr-link.liljackson.org/",
-    "image": "https://gr-link.liljackson.org/assets/images/og-image.png",
-    "installUrl": "https://apps.apple.com/us/app/gr-link/id6757835191",
-    "downloadUrl": "https://apps.apple.com/us/app/gr-link/id6757835191",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://gr-link.liljackson.org/#organization",
+        "name": "GR Link",
+        "url": "https://gr-link.liljackson.org/",
+        "logo": "https://gr-link.liljackson.org/assets/images/app-icon.png",
+        "email": "support@liljackson.org",
+        "description": "Independent developer of the GR Link companion application for Ricoh GR cameras. Not affiliated with, endorsed by, or sponsored by Ricoh Imaging Company, Ltd."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://gr-link.liljackson.org/#website",
+        "url": "https://gr-link.liljackson.org/",
+        "name": "GR Link",
+        "inLanguage": ["en", "zh-Hans", "ja", "ko"],
+        "publisher": {
+          "@id": "https://gr-link.liljackson.org/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://gr-link.liljackson.org/#app",
+        "name": "GR Link",
+        "operatingSystem": "iOS, watchOS, HarmonyOS",
+        "applicationCategory": "PhotographyApplication",
+        "description": "A free, independent companion app for Ricoh GR II through GR IV cameras on iPhone, Apple Watch, and HarmonyOS, with remote control, live view, JPEG and DNG transfer, GR collage frames, geotagging, recipes, and optional iCloud sync.",
+        "softwareVersion": "1.20.12",
+        "requirements": "Requires iOS 17.2 or later (Apple Watch companion included), or HarmonyOS NEXT",
+        "url": "https://gr-link.liljackson.org/",
+        "image": "https://gr-link.liljackson.org/assets/images/og-image.png",
+        "installUrl": "https://apps.apple.com/us/app/gr-link/id6757835191",
+        "downloadUrl": "https://apps.apple.com/us/app/gr-link/id6757835191",
+        "sameAs": [
+          "https://apps.apple.com/us/app/gr-link/id6757835191",
+          "https://appgallery.huawei.com/app/detail?id=com.liljackson.grlink"
+        ],
+        "featureList": [
+          "Bluetooth LE pairing and local camera Wi-Fi handoff",
+          "Remote shutter release and Live View with Touch AF",
+          "Apple Watch companion with BLE shutter, countdown, Bulb and interval timers, Live View Touch AF, and Quick Review",
+          "JPEG and RAW (DNG) gallery browsing, swipe culling, and background batch transfer",
+          "GR Collage Frames with 9 Ricoh GR camera bodies, EXIF metadata bands, and 4-level margins",
+          "Image Control film recipe management and .grrecipe sharing",
+          "Optional geotagging and optional private iCloud sync"
+        ],
+        "publisher": {
+          "@id": "https://gr-link.liljackson.org/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://gr-link.liljackson.org/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which Ricoh GR cameras are supported by GR Link?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GR Link supports Ricoh GR II, GR III, GR III HDF, GR IIIx, GR IIIx HDF, GR IV, GR IV HDF, and GR IV Monochrome. Individual connection, Live View, and recipe features adapt to each model and firmware."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What platforms does GR Link support and how much does it cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GR Link is free on the Apple App Store (requires iOS 17.2 or later, with the Apple Watch companion included) and on Huawei AppGallery for HarmonyOS NEXT phones and foldables."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do GR IV, GR III / IIIx, and GR II pair with GR Link?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GR IV uses confirm-only Bluetooth pairing after skipping the GR WORLD QR screen until GR_xxxxxx appears. GR III and GR IIIx use manual 6-digit Bluetooth pairing with Action Mode set to On anytime. GR II connects directly over camera Wi-Fi without Bluetooth handoff."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does GR Link upload photos or track users?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. GR Link communicates directly with your camera over local Bluetooth and Wi-Fi, operates no developer servers, and includes no analytics, advertising, or tracking SDKs. Optional iOS recipe sync uses your own private iCloud container."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is GR Link made by Ricoh?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. GR Link is independently developed and is not affiliated with, endorsed by, or sponsored by Ricoh Imaging Company, Ltd."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -407,5 +495,6 @@
 
   <!-- JS -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/webmcp.js" defer></script>
 </body>
 </html>
