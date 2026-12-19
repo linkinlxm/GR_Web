@@ -1,0 +1,22 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/configuration/schema.json",
+  "name": "liljackson-agentready-edge",
+  "main": "./worker.js",
+  "compatibility_date": "2026-12-19",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "routes": [
+    {
+      "pattern": "gr-link.liljackson.org/*",
+      "zone_name": "liljackson.org"
+    },
+    {
+      "pattern": "mirroview.liljackson.org/*",
+      "zone_name": "liljackson.org"
+    }
+  ]
+}

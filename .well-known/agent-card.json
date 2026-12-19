@@ -3,6 +3,13 @@
   "description": "Read-only product knowledge, Ricoh GR II through GR IV camera compatibility matrix, BLE/Wi-Fi pairing guide, and official iOS/Apple Watch/HarmonyOS download discovery for the independent GR Link companion app.",
   "url": "https://gr-link.liljackson.org/",
   "version": "1.20.12",
+  "supportedInterfaces": [
+    {
+      "url": "https://gr-link.liljackson.org/",
+      "protocolBinding": "HTTP+JSON",
+      "protocolVersion": "1.0"
+    }
+  ],
   "documentationUrl": "https://gr-link.liljackson.org/llms.txt",
   "provider": {
     "organization": "GR Link (Independent Developer — liljackson)",

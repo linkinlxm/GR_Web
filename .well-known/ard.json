@@ -1,5 +1,53 @@
 {
+  "specVersion": "0.9",
   "version": "1.0",
+  "host": {
+    "displayName": "GR Link",
+    "identifier": "did:web:gr-link.liljackson.org"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:gr-link.liljackson.org:companion:a2a",
+      "displayName": "GR Link Documentation & Compatibility Agent Card",
+      "type": "application/a2a-agent-card+json",
+      "url": "https://gr-link.liljackson.org/.well-known/agent-card.json",
+      "representativeQueries": [
+        "which Ricoh GR cameras are compatible with GR Link",
+        "how to pair Ricoh GR IV or GR IIIx over Bluetooth and Wi-Fi",
+        "compare GR Link features on iPhone, Apple Watch, and HarmonyOS NEXT"
+      ]
+    },
+    {
+      "identifier": "urn:air:gr-link.liljackson.org:companion:skills",
+      "displayName": "GR Link Companion Agent Skills Index",
+      "type": "application/json",
+      "url": "https://gr-link.liljackson.org/.well-known/agent-skills/index.json",
+      "representativeQueries": [
+        "install the GR Link companion skill for camera support questions",
+        "troubleshoot Ricoh GR Wi-Fi connection and RAW DNG transfer"
+      ]
+    },
+    {
+      "identifier": "urn:air:gr-link.liljackson.org:catalog:api",
+      "displayName": "GR Link RFC 9727 API & Documentation Catalog",
+      "type": "application/linkset+json",
+      "url": "https://gr-link.liljackson.org/.well-known/api-catalog",
+      "representativeQueries": [
+        "discover GR Link machine-readable documentation and canonical product data",
+        "find GR Link official App Store, Huawei AppGallery, and TestFlight links"
+      ]
+    },
+    {
+      "identifier": "urn:air:gr-link.liljackson.org:docs:llms",
+      "displayName": "GR Link llms.txt Documentation Index",
+      "type": "text/markdown",
+      "url": "https://gr-link.liljackson.org/llms.txt",
+      "representativeQueries": [
+        "read concise GR Link feature summary and Markdown mirror URLs",
+        "check GR Link privacy architecture and zero-server local operation"
+      ]
+    }
+  ],
   "site": {
     "name": "GR Link",
     "url": "https://gr-link.liljackson.org/",
@@ -15,6 +63,7 @@
     "llmsTxt": "https://gr-link.liljackson.org/llms.txt",
     "llmsFullTxt": "https://gr-link.liljackson.org/llms-full.txt",
     "apiCatalog": "https://gr-link.liljackson.org/.well-known/api-catalog",
+    "aiCatalog": "https://gr-link.liljackson.org/.well-known/ai-catalog.json",
     "agentSkillsIndex": "https://gr-link.liljackson.org/.well-known/agent-skills/index.json",
     "agentCard": "https://gr-link.liljackson.org/.well-known/agent-card.json",
     "sitemap": "https://gr-link.liljackson.org/sitemap.xml",

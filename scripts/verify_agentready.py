@@ -229,37 +229,58 @@ def main() -> int:
         if not any(e.startswith("agent-skills") for e in errors):
             checks_passed.append("/.well-known/agent-skills/index.json + SKILL.md SHA-256 match")
 
-        # 7. /.well-known/agent-card.json (A2A)
+        # 7. /.well-known/agent-card.json (A2A 1.0)
         card_bytes = check_url_200(base_url, "/.well-known/agent-card.json", "agent-card", errors)
         try:
             card = json.loads(card_bytes)
-            for field in ["name", "description", "url", "version", "capabilities", "skills"]:
+            for field in ["name", "description", "url", "version", "supportedInterfaces", "capabilities", "skills"]:
                 if field not in card:
                     errors.append(f"agent-card: missing field `{field}`")
+            interfaces = card.get("supportedInterfaces")
+            if not isinstance(interfaces, list) or not interfaces:
+                errors.append("agent-card: `supportedInterfaces` must be a non-empty array")
+            else:
+                for iface in interfaces:
+                    for key in ("url", "protocolBinding", "protocolVersion"):
+                        if not iface.get(key):
+                            errors.append(f"agent-card: supportedInterfaces entry missing `{key}`")
             for sk in card.get("skills", []):
                 if sk.get("documentationUrl"):
                     check_url_200(base_url, sk["documentationUrl"], "agent-card skill doc", errors)
         except json.JSONDecodeError as exc:
             errors.append(f"agent-card: invalid JSON: {exc}")
         if not any(e.startswith("agent-card") for e in errors):
-            checks_passed.append("/.well-known/agent-card.json valid A2A metadata")
+            checks_passed.append("/.well-known/agent-card.json valid A2A 1.0 metadata")
 
-        # 8. /.well-known/ard.json
-        ard_bytes = check_url_200(base_url, "/.well-known/ard.json", "ard.json", errors)
-        try:
-            ard = json.loads(ard_bytes)
-            for key, val in (ard.get("discovery") or {}).items():
-                check_url_200(base_url, val, f"ard.json discovery[{key}]", errors)
-            for mirror in ard.get("markdownMirrors") or []:
-                check_url_200(base_url, mirror["html"], "ard.json mirror html", errors)
-                check_url_200(base_url, mirror["markdown"], "ard.json mirror md", errors)
-            webmcp_script = (ard.get("webmcp") or {}).get("script")
-            if webmcp_script:
-                check_url_200(base_url, webmcp_script, "ard.json webmcp script", errors)
-        except json.JSONDecodeError as exc:
-            errors.append(f"ard.json: invalid JSON: {exc}")
-        if not any(e.startswith("ard.json") for e in errors):
-            checks_passed.append("/.well-known/ard.json valid with all endpoints HTTP 200")
+        # 8. /.well-known/ard.json & /.well-known/ai-catalog.json (ARD 0.9)
+        for ard_path in ("/.well-known/ard.json", "/.well-known/ai-catalog.json"):
+            ard_bytes = check_url_200(base_url, ard_path, ard_path, errors)
+            try:
+                ard = json.loads(ard_bytes)
+                entries = ard.get("entries")
+                if not isinstance(entries, list) or not entries:
+                    errors.append(f"{ard_path}: missing non-empty `entries` array")
+                else:
+                    for entry in entries:
+                        for req in ("identifier", "type", "url"):
+                            if not entry.get(req):
+                                errors.append(f"{ard_path}: entry missing `{req}`")
+                        if "data" in entry:
+                            errors.append(f"{ard_path}: entry must not specify both `url` and `data`")
+                        if entry.get("url"):
+                            check_url_200(base_url, entry["url"], f"{ard_path} entry[{entry.get('identifier')}]", errors)
+                for key, val in (ard.get("discovery") or {}).items():
+                    check_url_200(base_url, val, f"{ard_path} discovery[{key}]", errors)
+                for mirror in ard.get("markdownMirrors") or []:
+                    check_url_200(base_url, mirror["html"], f"{ard_path} mirror html", errors)
+                    check_url_200(base_url, mirror["markdown"], f"{ard_path} mirror md", errors)
+                webmcp_script = (ard.get("webmcp") or {}).get("script")
+                if webmcp_script:
+                    check_url_200(base_url, webmcp_script, f"{ard_path} webmcp script", errors)
+            except json.JSONDecodeError as exc:
+                errors.append(f"{ard_path}: invalid JSON: {exc}")
+        if not any(e.startswith(("/.well-known/ard.json", "/.well-known/ai-catalog.json")) for e in errors):
+            checks_passed.append("/.well-known/ard.json & /.well-known/ai-catalog.json valid ARD 0.9 with all endpoints HTTP 200")
 
         # 9. Homepage HTML head links, JSON-LD, WebMCP script, and link reachability
         html_pages = [
